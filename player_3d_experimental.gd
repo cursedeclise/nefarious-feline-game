@@ -1,5 +1,6 @@
 extends CharacterBody3D
-
+@onready var animator=%AnimationPlayer
+@onready var skeleton=%Skeleton3D
 const SPEED = 10.5
 const JUMP_VELOCITY = 9.8
 var canjump=true
@@ -29,11 +30,14 @@ func _physics_process(delta: float) -> void:
 			velocity.y = JUMP_VELOCITY/1.11
 			if Input.is_action_pressed("moveF") or Input.is_action_pressed("moveB") or Input.is_action_pressed("moveL") or Input.is_action_pressed("moveR"):
 				moveblock=true
+				
 		else:
 			velocity.y = JUMP_VELOCITY
 		canjump=false
-		
-		
+	if Input.is_action_pressed("moveF") or Input.is_action_pressed("moveB"):
+		animator.play("run")
+	else:
+		animator.play("IdleAnim1")
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	var input_dir := Input.get_vector("moveL", "moveR", "moveF", "moveB")
@@ -42,6 +46,7 @@ func _physics_process(delta: float) -> void:
 		if direction:
 			velocity.x = direction.x * SPEED
 			velocity.z = direction.z * SPEED
+			
 		else:
 			velocity.x = move_toward(velocity.x, 0, SPEED)
 			velocity.z = move_toward(velocity.z, 0, SPEED)
@@ -85,8 +90,10 @@ func _update_camera(delta):
 	
 	_player_rotation = Vector3(0.0,_mouse_rotation.y,0.0)
 	_camera_rotation = Vector3(_mouse_rotation.x,0.0,0.0)
+	#skeleton.set_bone_pose_rotation(8,Quaternion(Vector3(0,0,1),_tilt_input))
 	
 	CAMERA_CONTROLLER.transform.basis = Basis.from_euler(_camera_rotation)
+	skeleton.set_bone_pose_rotation(8,Basis.from_euler(Vector3(-1*_camera_rotation.x,0.0,PI/2)))
 	CAMERA_CONTROLLER.rotation.z = 0.0
 	
 	global_transform.basis = Basis.from_euler(_player_rotation)
