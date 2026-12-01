@@ -3,8 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://btfvaxt4o1f78" path="res://assets/Reference/Scenes/player_3d.tscn" id="1_b2m5v"]
 [ext_resource type="Texture2D" uid="uid://brbtohct73mlt" path="res://assets/textures/checkboard.png" id="1_yasw7"]
 [ext_resource type="Material" uid="uid://ccypd81s0p18j" path="res://new_standard_material_3d.tres" id="2_viysf"]
-[ext_resource type="PackedScene" uid="uid://bvn24mak1sy54" path="res://full_offbrand_dalek.glb" id="3_aaho8"]
 [ext_resource type="PackedScene" uid="uid://7n1ap2he21li" path="res://assets/Reference/Scenes/target_3d.tscn" id="4_gkp25"]
+[ext_resource type="PackedScene" uid="uid://csowjt5ihprc7" path="res://telaport.tscn" id="7_c633x"]
 [ext_resource type="PackedScene" uid="uid://b430yfkptn0l8" path="res://assets/Models/shiny_telaport.glb" id="9_tpjcj"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w6k2d"]
@@ -214,10 +214,7 @@ environment = SubResource("Environment_obgk2")
 [node name="Target3D" parent="Everything else" unique_id=1656957094 instance=ExtResource("4_gkp25")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -2)
 
-[node name="shiny_telaport" parent="Everything else" unique_id=1107218494 instance=ExtResource("9_tpjcj")]
-
 [node name="shiny_telaport2" parent="Everything else" unique_id=1751512063 instance=ExtResource("9_tpjcj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55, 59, 54)
 
-[node name="full_offbrand_dalek" parent="Everything else" unique_id=2004082090 instance=ExtResource("3_aaho8")]
-transform = Transform3D(-0.67844456, 0, -0.7346516, 0, 1, 0, 0.7346516, 0, -0.67844456, 4.708148, 4.1120586, -86.82648)
+[node name="Area3D" parent="." unique_id=747051320 instance=ExtResource("7_c633x")]
