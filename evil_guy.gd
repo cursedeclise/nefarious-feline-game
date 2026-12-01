@@ -4,8 +4,17 @@ extends Node3D
 # Called when the node enters the scene tree for the first time.
 func _physics_process(delta: float) -> void:
 	anim.play("up_001")
+	await get_tree().create_timer(1.0).timeout
+	
+
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
+
+
+func _ready() -> void:
+	pass
+	
+	
