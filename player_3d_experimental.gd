@@ -33,10 +33,13 @@ func _physics_process(delta: float) -> void:
 				
 		else:
 			velocity.y = JUMP_VELOCITY
+			animator.stop()
+			animator.play("Jump")
 		canjump=false
-	if Input.is_action_pressed("moveF") or Input.is_action_pressed("moveB"):
-		animator.play("run")
-	else:
+	if Input.is_action_pressed("moveF") and is_on_floor() or Input.is_action_pressed("moveB") and is_on_floor():
+		if canjump==true:
+			animator.play("run")
+	elif is_on_floor() and canjump==true:
 		animator.play("IdleAnim1")
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.
