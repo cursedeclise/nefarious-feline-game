@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cvkg4c8iwmurx"]
+
+[node name="Marker3D" type="Marker3D" unique_id=1753796798]
+
+[node name="Timer" type="Timer" parent="." unique_id=175449455]
+
+[node name="Timer2" type="Timer" parent="." unique_id=1463944210]
