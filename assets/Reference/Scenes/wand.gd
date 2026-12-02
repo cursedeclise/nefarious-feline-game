@@ -3,10 +3,11 @@ extends Marker3D
 @export var projectile_scene_2: PackedScene = null
 @onready var _timer2: Timer = %Timer2
 @onready var _timer: Timer = %Timer
-@export var recoil=1
+@export var recoil=1.0
 var kickbackPos=0.0
 var velocity=0
 var acceleration=0
+@export var aim_compensation=7
 @export_range(0,30,1) var fire_rate:=1.0:
 
 	set(new_fire_rate):
@@ -39,8 +40,8 @@ func _physics_process(_delta: float) -> void:
 
 	if Input.is_action_pressed("shoot") and _timer.is_stopped():
 		shoot()
-		velocity=9
-		acceleration=75
+		velocity=9*recoil
+		acceleration=75*recoil
 	elif Input.is_action_pressed("bigshoot") and _timer2.is_stopped():
 		bigshoot()
 	
@@ -50,8 +51,10 @@ func shoot() -> void:
 	# Add the projectile as a sibling of the player so it is not affected by the wand or the player's transform.
 	owner.add_sibling(projectile)
 	projectile.global_transform=global_transform
-	var spreadangle:=randf_range(-bullet_spread/2.0, bullet_spread/2.0)
+	var spreadangle:=randf_range(-1*(bullet_spread/2.0), bullet_spread/2.0)
+	projectile.rotate_object_local(Vector3(1,0,0),0.0174533*-aim_compensation)
 	projectile.rotate_y(spreadangle)
+	
 	projectile.maxrange=max_range
 	projectile.speed=projectile_speed
 	projectile.can_hit=0b010

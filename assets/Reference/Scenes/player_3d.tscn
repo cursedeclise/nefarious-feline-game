@@ -531,7 +531,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
 shape = SubResource("CylinderShape3D_obgk2")
 
 [node name="CameraAnchor" type="Camera3D" parent="." unique_id=1471766591]
-transform = Transform3D(1, 0, 0, 0, 0.9659259, 0.25881907, 0, -0.25881907, 0.9659258, 0, 1.6434654, 0)
+transform = Transform3D(1, 0, 0, 0, 0.9659258, 0.25881904, 0, -0.25881904, 0.9659258, 0, 1.6434654, 0)
 
 [node name="Camera3D" type="Camera3D" parent="CameraAnchor" unique_id=1238848971]
 unique_name_in_owner = true
@@ -540,10 +540,13 @@ current = true
 fov = 30.0
 
 [node name="Wand" parent="CameraAnchor" unique_id=1502871393 instance=ExtResource("3_duieb")]
-transform = Transform3D(0.39999998, 0, 0, 0, 0.38637054, -0.10352771, 0, 0.10352771, 0.38637057, 0.21481764, 0.11219823, -0.9744588)
+transform = Transform3D(0.39999998, 0, 0, 0, 0.38637054, -0.10352768, 0, 0.10352767, 0.38637057, 0.21481764, 0.11219823, -0.9744588)
+recoil = 0.6
+aim_compensation = 9
+bullet_spread = 0.10471975511965978
 
 [node name="PlasmaBolter" parent="CameraAnchor/Wand" unique_id=1746489572 instance=ExtResource("3_exd6r")]
-transform = Transform3D(0.15, 0, 0, 0, 0.15, -3.725288e-09, 0, 9.313217e-10, 0.15, 0.007788956, 0.005489111, 0.34098816)
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 0.007788956, 0.005489111, 0.34098816)
 
 [node name="Hurtbox3D" type="Area3D" parent="." unique_id=589406356]
 script = ExtResource("4_qu5ip")
