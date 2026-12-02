@@ -98,11 +98,10 @@ func _update_camera(delta):
 	
 	_player_rotation = Vector3(0.0,_mouse_rotation.y,0.0)
 	_camera_rotation = Vector3(_mouse_rotation.x,0.0,0.0)
-	#skeleton.set_bone_pose_rotation(8,Quaternion(Vector3(0,0,1),_tilt_input))
 	
 	CAMERA_CONTROLLER.transform.basis = Basis.from_euler(_camera_rotation)
 	skeleton.set_bone_pose_rotation(8,Basis.from_euler(Vector3(-1*_camera_rotation.x,0.0,PI/2)))
-	skeleton.set_bone_pose_rotation(3, Basis.from_euler(Vector3(-1*(_camera_rotation.x+0.2),0.0,0.0)))
+	skeleton.set_bone_pose_rotation(3,Basis.from_euler(Vector3(-1*(_camera_rotation.x+0.2),0.0,0.0)))
 	CAMERA_CONTROLLER.rotation.z = 0.0
 	
 	global_transform.basis = Basis.from_euler(_player_rotation)

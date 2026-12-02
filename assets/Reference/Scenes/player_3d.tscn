@@ -402,6 +402,115 @@ tracks/14/loop_wrap = true
 tracks/14/keys = PackedFloat32Array(0, 1, 0.00038447196, -1.6040296e-08, -4.2552125e-11, 0.99999994, 0.033333335, 1, 0.00038426658, 1.2561508e-05, -0.03271367, 0.9994647, 0.06666667, 1, 0.00038274325, 3.6410554e-05, -0.09474427, 0.9955016, 0.1, 1, 0.00037913362, 6.3843596e-05, -0.16609617, 0.9861095, 0.13333334, 1, 0.00037443577, 8.727487e-05, -0.2270394, 0.97388554, 0.16666667, 1, 0.0003713802, 9.947708e-05, -0.2587773, 0.96593696, 0.2, 1, 0.00037140542, 9.9383935e-05, -0.25853473, 0.966002, 0.23333333, 1, 0.0003715417, 9.887094e-05, -0.25720042, 0.96635807, 0.26666668, 1, 0.00037186174, 9.765754e-05, -0.25404468, 0.9671924, 0.3, 1, 0.00037243142, 9.5461575e-05, -0.2483332, 0.9686746, 0.33333334, 1, 0.00037330374, 9.199794e-05, -0.23932329, 0.9709399, 0.36666667, 1, 0.00037465367, 8.6332795e-05, -0.22458865, 0.9744537, 0.4, 1, 0.00037606922, 7.994005e-05, -0.20796177, 0.9781369, 0.43333334, 1, 0.00037731114, 7.385585e-05, -0.19213746, 0.98136795, 0.46666667, 1, 0.00037820562, 6.912976e-05, -0.17984535, 0.98369485, 0.5, 1, 0.00037862113, 6.6818146e-05, -0.17383291, 0.9847751)
 
 [sub_resource type="Animation" id="Animation_e01dp"]
+resource_name = "idleanim2"
+length = 0.001
+tracks/0/type = "position_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("armature/Skeleton3D:abdomen")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, -0.27996558, 0)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("armature/Skeleton3D:abdomen")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("armature/Skeleton3D:chest")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("armature/Skeleton3D:head")
+tracks/3/interp = 0
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/4/type = "rotation_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("armature/Skeleton3D:upperarm.L")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0.039229654, -0.034790494, -0.53756964, 0.84158754)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("armature/Skeleton3D:forearm.L")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0.11392832, -0.008796051, -0.07647364, 0.9905023)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("armature/Skeleton3D:hand.L")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, -0.11591676, -0.0028699755, -0.16210383, 0.9799375)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("armature/Skeleton3D:upperarm.R")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, -0.06860148, -0.036582924, 0.49834502, 0.8634858)
+tracks/8/type = "rotation_3d"
+tracks/8/imported = true
+tracks/8/enabled = true
+tracks/8/path = NodePath("armature/Skeleton3D:forearm.R")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = PackedFloat32Array(0, 1, 0.81049687, 0.06874034, 0.049158707, 0.5796146)
+tracks/9/type = "rotation_3d"
+tracks/9/imported = true
+tracks/9/enabled = true
+tracks/9/path = NodePath("armature/Skeleton3D:hand.R")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = PackedFloat32Array(0, 1, -0.102487095, 0.045414697, 0.1682417, 0.97935116)
+tracks/10/type = "rotation_3d"
+tracks/10/imported = true
+tracks/10/enabled = true
+tracks/10/path = NodePath("armature/Skeleton3D:hip.L")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = PackedFloat32Array(0, 1, -0.51881987, -0.4804434, -0.51882, 0.48044342)
+tracks/11/type = "rotation_3d"
+tracks/11/imported = true
+tracks/11/enabled = true
+tracks/11/path = NodePath("armature/Skeleton3D:thigh.L")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = PackedFloat32Array(0, 1, -0.6723642, 9.53313e-08, -1.373543e-07, 0.74022055)
+tracks/12/type = "rotation_3d"
+tracks/12/imported = true
+tracks/12/enabled = true
+tracks/12/path = NodePath("armature/Skeleton3D:shin.L")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = PackedFloat32Array(0, 1, 0.00038447196, -1.03168944e-07, 8.838461e-11, 0.99999994)
+tracks/13/type = "rotation_3d"
+tracks/13/imported = true
+tracks/13/enabled = true
+tracks/13/path = NodePath("armature/Skeleton3D:thigh.R")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = PackedFloat32Array(0, 1, -0.6723642, -7.090162e-09, 5.7202257e-08, 0.74022055)
+tracks/14/type = "rotation_3d"
+tracks/14/imported = true
+tracks/14/enabled = true
+tracks/14/path = NodePath("armature/Skeleton3D:shin.R")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = PackedFloat32Array(0, 1, 0.00038447196, -1.6040296e-08, -4.2552125e-11, 0.99999994)
+
+[sub_resource type="Animation" id="Animation_53ceg"]
 resource_name = "run"
 tracks/0/type = "position_3d"
 tracks/0/imported = true
@@ -509,11 +618,12 @@ tracks/14/interp = 1
 tracks/14/loop_wrap = true
 tracks/14/keys = PackedFloat32Array(0, 1, 0.0003839232, 2.0551139e-05, -0.053493984, 0.9985681, 0.033333335, 1, 0.0003787037, 6.634899e-05, -0.17261319, 0.98498964, 0.06666667, 1, 0.00035838122, 0.00013921756, -0.36214057, 0.9321234, 0.1, 1, 0.00032938953, 0.00019829604, -0.51579756, 0.85671043, 0.13333334, 1, 0.00031566087, 0.00021949285, -0.5709264, 0.8210012, 0.16666667, 1, 0.00033545427, 0.00018785411, -0.48863828, 0.8724864, 0.2, 1, 0.00036370795, 0.00012463942, -0.3242223, 0.9459809, 0.23333333, 1, 0.00037584477, 8.098685e-05, -0.21068501, 0.9775539, 0.26666668, 1, 0.0003781584, 6.938515e-05, -0.18050998, 0.98357314, 0.3, 1, 0.0003743296, 8.7724286e-05, -0.22820899, 0.9736121, 0.33333334, 1, 0.00036514286, 0.00012037131, -0.31312028, 0.9497134, 0.4, 1, 0.00032879936, 0.00019927183, -0.5183353, 0.85517746, 0.43333334, 1, 0.00030589942, 0.00023290364, -0.6058074, 0.79561126, 0.46666667, 1, 0.000283223, 0.00026000693, -0.67629963, 0.73662657, 0.5, 1, 0.0002637696, 0.0002797223, -0.7275793, 0.68602353, 0.53333336, 1, 0.00025278341, 0.00028968847, -0.7535, 0.6574479, 0.56666666, 1, 0.0002468488, 0.00029476188, -0.7666943, 0.64201224, 0.6, 1, 0.00024444627, 0.00029675744, -0.7718839, 0.6357635, 0.6333333, 1, 0.00024559168, 0.00029580985, -0.7694197, 0.6387434, 0.6666667, 1, 0.0002519106, 0.0002904465, -0.75547147, 0.6551815, 0.7, 1, 0.00026819203, 0.0002754835, -0.7165536, 0.69753194, 0.73333335, 1, 0.00028844978, 0.00025419466, -0.66118383, 0.7502239, 0.76666665, 1, 0.00031019852, 0.00022714605, -0.5908332, 0.8067937, 0.8, 1, 0.00033125814, 0.00019515835, -0.507636, 0.86157167, 0.8666667, 1, 0.00036467248, 0.000121788245, -0.3168067, 0.94849, 0.9, 1, 0.00037485352, 8.545891e-05, -0.22231714, 0.9749744, 0.93333334, 1, 0.00038066274, 5.39837e-05, -0.14045188, 0.9900875, 0.96666664, 1, 0.000383211, 3.110986e-05, -0.08095732, 0.9967176, 1, 1, 0.0003839232, 2.0551139e-05, -0.053493984, 0.9985681)
 
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_53ceg"]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5745v"]
 _data = {
 &"IdleAnim1": SubResource("Animation_ao366"),
 &"Jump": SubResource("Animation_o6ej4"),
-&"run": SubResource("Animation_e01dp")
+&"idleanim2": SubResource("Animation_e01dp"),
+&"run": SubResource("Animation_53ceg")
 }
 
 [node name="Player3d" type="CharacterBody3D" unique_id=1995079123 node_paths=PackedStringArray("CAMERA_CONTROLLER")]
@@ -556,13 +666,13 @@ metadata/_custom_type_script = "uid://ikaty2xb1dur"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_obgk2")
 
-[node name="the-one-true-robot" type="Node3D" parent="." unique_id=536160543]
+[node name="the-one-true-robot" type="Node3D" parent="." unique_id=1776034646]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="armature" type="Node3D" parent="the-one-true-robot" unique_id=1886178484]
+[node name="armature" type="Node3D" parent="the-one-true-robot" unique_id=1763167468]
 transform = Transform3D(0.21431206, 0, 0, 0, 0.21431206, 0, 0, 0, 0.21431206, 0, 1.100018, -0.013832986)
 
-[node name="Skeleton3D" type="Skeleton3D" parent="the-one-true-robot/armature" unique_id=1190057908]
+[node name="Skeleton3D" type="Skeleton3D" parent="the-one-true-robot/armature" unique_id=1739930865]
 unique_name_in_owner = true
 bones/0/name = "abdomen"
 bones/0/parent = -1
@@ -698,19 +808,19 @@ bones/18/position = Vector3(0, -0.2799654, 7.450581e-09)
 bones/18/rotation = Quaternion(0, 0, 0, 1)
 bones/18/scale = Vector3(1, 1, 1)
 
-[node name="body" type="MeshInstance3D" parent="the-one-true-robot/armature/Skeleton3D" unique_id=1552513323]
+[node name="body" type="MeshInstance3D" parent="the-one-true-robot/armature/Skeleton3D" unique_id=1814872586]
 mesh = SubResource("ArrayMesh_ax731")
 skin = SubResource("Skin_c77wm")
 skeleton = NodePath("..")
 
-[node name="Empty" type="Node3D" parent="the-one-true-robot" unique_id=714704818]
+[node name="Empty" type="Node3D" parent="the-one-true-robot" unique_id=556701936]
 transform = Transform3D(0, 0.407, 0, 1.2129545e-08, -3.6148862e-16, -0.407, -0.407, 0, -1.2129545e-08, -0.73434365, 1.0099317, -0.22169234)
 
-[node name="Empty_001" type="Node3D" parent="the-one-true-robot" unique_id=733038982]
+[node name="Empty_001" type="Node3D" parent="the-one-true-robot" unique_id=129795829]
 transform = Transform3D(0.40726864, 0, 0, 0, 0, -0.40726864, 0, 0.40726864, 0, 0.022285305, 0.9953595, -0.30858177)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="the-one-true-robot" unique_id=1517880395]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="the-one-true-robot" unique_id=641243173]
 unique_name_in_owner = true
-libraries/ = SubResource("AnimationLibrary_53ceg")
+libraries/ = SubResource("AnimationLibrary_5745v")
 
 [connection signal="timeout" from="coyotetimer" to="." method="_on_coyotetimer_timeout"]
