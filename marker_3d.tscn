@@ -1,7 +1,17 @@
 [gd_scene format=3 uid="uid://cvkg4c8iwmurx"]
 
+[ext_resource type="Script" uid="uid://dlpwpc7wfbwdd" path="res://marker_3d.gd" id="1_uywx6"]
+[ext_resource type="PackedScene" uid="uid://do0v6f0n8bkrf" path="res://assets/Reference/Scenes/projectile_3d.tscn" id="2_4f8bg"]
+
 [node name="Marker3D" type="Marker3D" unique_id=1753796798]
+script = ExtResource("1_uywx6")
+projectile_scene = ExtResource("2_4f8bg")
 
 [node name="Timer" type="Timer" parent="." unique_id=175449455]
+unique_name_in_owner = true
 
 [node name="Timer2" type="Timer" parent="." unique_id=1463944210]
+unique_name_in_owner = true
+autostart = true
+
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
