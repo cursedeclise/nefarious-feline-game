@@ -1,5 +1,5 @@
 extends Node3D
-
+signal done
 @onready var anim: AnimationPlayer = find_child("AnimationPlayer", true, false)
 # Called when the node enters the scene tree for the first time.
 func _physics_process(delta: float) -> void:
@@ -21,4 +21,8 @@ func _ready() -> void:
 
 
 func _on_area_3d_area_entered(area: Area3D) -> void:
+	done.emit()
+
+
+func _on_done() -> void:
 	pass # Replace with function body.

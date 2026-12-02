@@ -40,5 +40,12 @@ func shoot() -> void:
 	_timer.start()
 
 
+
+
 func _on_timer_2_timeout() -> void:
+	if done
 	shoot()
+
+
+func _on_node_3d_done() -> void:
+	pass # Replace with function body.
