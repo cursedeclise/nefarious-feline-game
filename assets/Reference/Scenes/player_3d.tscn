@@ -539,11 +539,11 @@ transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 0.5, 0, 4.5)
 current = true
 fov = 30.0
 
-[node name="PlasmaBolter" parent="CameraAnchor" unique_id=1746489572 instance=ExtResource("3_exd6r")]
-transform = Transform3D(0.06, 0, 0, 0, 0.05795558, -0.015529157, 0, 0.015529157, 0.057955585, 0.21793324, 0.07901728, -0.8421428)
+[node name="Wand" parent="CameraAnchor" unique_id=1502871393 instance=ExtResource("3_duieb")]
+transform = Transform3D(0.39999998, 0, 0, 0, 0.38637054, -0.10352771, 0, 0.10352771, 0.38637057, 0.21481764, 0.11219823, -0.9744588)
 
-[node name="Wand" parent="CameraAnchor/PlasmaBolter" unique_id=1502871393 instance=ExtResource("3_duieb")]
-transform = Transform3D(6.6666665, 0, 0, 0, 6.666666, 0, 0, 0, 6.666666, -0.051926613, -0.03659433, -2.2732527)
+[node name="PlasmaBolter" parent="CameraAnchor/Wand" unique_id=1746489572 instance=ExtResource("3_exd6r")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, -3.725288e-09, 0, 9.313217e-10, 0.15, 0.007788956, 0.005489111, 0.34098816)
 
 [node name="Hurtbox3D" type="Area3D" parent="." unique_id=589406356]
 script = ExtResource("4_qu5ip")
@@ -657,7 +657,7 @@ bones/13/parent = 12
 bones/13/rest = Transform3D(0.99999994, 7.515027e-08, 3.2583662e-07, -3.3153967e-07, 0.09585285, 0.9953955, 4.357187e-08, -0.99539554, 0.095852844, -2.2013791e-10, 0.6083841, 3.6390972e-07)
 bones/13/enabled = true
 bones/13/position = Vector3(-2.2013791e-10, 0.6083841, 3.6390972e-07)
-bones/13/rotation = Quaternion(-0.6723642, 9.53313e-08, -1.3735429e-07, 0.74022055)
+bones/13/rotation = Quaternion(-0.6723642, 9.533131e-08, -1.373543e-07, 0.74022055)
 bones/13/scale = Vector3(0.99999994, 1, 0.99999994)
 bones/14/name = "shin.L"
 bones/14/parent = 13
@@ -678,7 +678,7 @@ bones/16/parent = 15
 bones/16/rest = Transform3D(0.99999994, -7.515026e-08, -8.741807e-08, 9.4218926e-08, 0.09585285, 0.9953955, -6.642495e-08, -0.99539554, 0.095852844, 2.2013791e-10, 0.6083841, 3.6390972e-07)
 bones/16/enabled = true
 bones/16/position = Vector3(2.2013791e-10, 0.6083841, 3.6390972e-07)
-bones/16/rotation = Quaternion(-0.6723642, -7.0901613e-09, 5.720226e-08, 0.74022055)
+bones/16/rotation = Quaternion(-0.6723642, -7.0901605e-09, 5.7202254e-08, 0.74022055)
 bones/16/scale = Vector3(0.99999994, 1, 0.99999994)
 bones/17/name = "shin.R"
 bones/17/parent = 16
