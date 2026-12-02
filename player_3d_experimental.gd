@@ -7,6 +7,7 @@ var canjump=true
 var gravity=Vector3(0,-15.8,0)
 var moveblock=true
 var anti_gravity=false
+var randomness=0
 
 
 func _physics_process(delta: float) -> void:
@@ -33,14 +34,16 @@ func _physics_process(delta: float) -> void:
 				
 		else:
 			velocity.y = JUMP_VELOCITY
-			animator.stop()
-			animator.play("Jump")
+		animator.stop()
+		animator.play("Jump")
 		canjump=false
 	if Input.is_action_pressed("moveF") and is_on_floor() or Input.is_action_pressed("moveB") and is_on_floor():
 		if canjump==true:
 			animator.play("run")
 	elif is_on_floor() and canjump==true:
-		animator.play("IdleAnim1")
+		randomness=randi_range(0,1000)
+		if randomness==0:
+			animator.play("IdleAnim1")
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	var input_dir := Input.get_vector("moveL", "moveR", "moveF", "moveB")
@@ -97,6 +100,7 @@ func _update_camera(delta):
 	
 	CAMERA_CONTROLLER.transform.basis = Basis.from_euler(_camera_rotation)
 	skeleton.set_bone_pose_rotation(8,Basis.from_euler(Vector3(-1*_camera_rotation.x,0.0,PI/2)))
+	skeleton.set_bone_pose_rotation(3, Basis.from_euler(Vector3(-1*(_camera_rotation.x+0.2),0.0,0.0)))
 	CAMERA_CONTROLLER.rotation.z = 0.0
 	
 	global_transform.basis = Basis.from_euler(_player_rotation)

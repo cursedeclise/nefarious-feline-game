@@ -3,7 +3,12 @@ extends Marker3D
 @export var projectile_scene_2: PackedScene = null
 @onready var _timer2: Timer = %Timer2
 @onready var _timer: Timer = %Timer
+@export var recoil=1
+var kickbackPos=0.0
+var velocity=0
+var acceleration=0
 @export_range(0,30,1) var fire_rate:=1.0:
+
 	set(new_fire_rate):
 		fire_rate=new_fire_rate
 		if _timer == null:
@@ -21,10 +26,24 @@ func _ready() -> void:
 	
 
 func _physics_process(_delta: float) -> void:
+	if _timer.is_stopped():
+		acceleration=0
+		velocity=0
+		position.z=-0.974
+	#else:
+		#acceleration=1	
+	velocity-=acceleration*_delta
+	position.z+=velocity*_delta
+	
+
+
 	if Input.is_action_pressed("shoot") and _timer.is_stopped():
 		shoot()
+		velocity=9
+		acceleration=75
 	elif Input.is_action_pressed("bigshoot") and _timer2.is_stopped():
 		bigshoot()
+	
 
 func shoot() -> void:
 	var projectile: Projectile3D = projectile_scene.instantiate()
