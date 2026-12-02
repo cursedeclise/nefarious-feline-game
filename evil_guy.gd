@@ -22,7 +22,3 @@ func _ready() -> void:
 
 func _on_area_3d_area_entered(area: Area3D) -> void:
 	done.emit()
-
-
-func _on_done() -> void:
-	pass # Replace with function body.

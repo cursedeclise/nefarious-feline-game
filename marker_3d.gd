@@ -3,6 +3,8 @@ extends Marker3D
 @export var projectile_scene_2: PackedScene = null
 @onready var _timer2: Timer = %Timer2
 @onready var _timer: Timer = %Timer
+@onready var done = false
+
 
 @export_range(0,30,1) var fire_rate:=10.0:
 	set(new_fire_rate):
@@ -22,7 +24,7 @@ func _ready() -> void:
 	
 
 func _physics_process(_delta: float) -> void:
-	print(_timer2.get_time_left())
+	pass
 
 		
 
@@ -43,9 +45,13 @@ func shoot() -> void:
 
 
 func _on_timer_2_timeout() -> void:
-	if done
 	shoot()
+
+		
+		
+	
+
 
 
 func _on_node_3d_done() -> void:
-	pass # Replace with function body.
+	var done = true
