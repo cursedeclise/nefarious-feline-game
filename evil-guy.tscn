@@ -5,7 +5,6 @@
 [ext_resource type="Script" uid="uid://fxcwjvk20yk7" path="res://area_3d.gd" id="3_5s68c"]
 [ext_resource type="Script" uid="uid://ikaty2xb1dur" path="res://Scripts/Hurtbox_3d.gd" id="3_pkekb"]
 [ext_resource type="PackedScene" uid="uid://cvkg4c8iwmurx" path="res://marker_3d.tscn" id="4_pkekb"]
-[ext_resource type="Script" uid="uid://5j0af5y5kxgb" path="res://assets/Reference/Scenes/projectile_3d.gd" id="5_c0nnw"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_mdgpn"]
 size = Vector3(6.199829, 1.6153564, 11.872009)
@@ -15,24 +14,6 @@ radius = 0.6197433
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_bfc31"]
 radius = 0.7363764
-
-[sub_resource type="SphereShape3D" id="SphereShape3D_obgk2"]
-radius = 0.3
-
-[sub_resource type="PackedScene" id="PackedScene_5s68c"]
-_bundled = {
-"conn_count": 0,
-"conns": PackedInt32Array(),
-"editable_instances": [],
-"id_paths": [PackedInt32Array(), PackedInt32Array(), PackedInt32Array()],
-"names": PackedStringArray("Projectile3D", "Area3D", "collision_layer", "collision_mask", "script", "can_hit", "CollisionShape3D", "CollisionShape3D", "unique_name_in_owner", "shape", "Timer", "Timer", "unique_name_in_owner", "wait_time", "one_shot", "CSGSphere3D", "CSGSphere3D", "transform"),
-"node_count": 4,
-"node_ids": PackedInt32Array(782685975, 2025680710, 1620673226, 1023496935),
-"node_paths": [NodePath("."), NodePath("."), NodePath(".")],
-"nodes": PackedInt32Array(-1, -1, 1, 0, -1, 4, 2, 0, 3, 1, 4, 2, 5, 3, 0, 1073741824, 0, 7, 6, -1, 2, 8, 4, 9, 5, 0, 1073741825, 0, 11, 10, -1, 3, 12, 6, 13, 7, 14, 8, 0, 1073741826, 0, 16, 15, -1, 1, 17, 9, 0),
-"variants": [4, 4, ExtResource("5_c0nnw"), 2, true, SubResource("SphereShape3D_obgk2"), true, 10.0, true, Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)],
-"version": 3
-}
 
 [node name="Node3D" type="CharacterBody3D" unique_id=822559015]
 transform = Transform3D(0.002658678, 0, 0.9999965, 0, 1, 0, -0.9999965, 0, 0.002658678, 0, 0, 0)
@@ -67,13 +48,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36604333, 0, 0)
 shape = SubResource("SphereShape3D_bfc31")
 
 [node name="Marker3D" parent="." unique_id=1753796798 instance=ExtResource("4_pkekb")]
-transform = Transform3D(0.023604421, 0, -1.3996103, 0, 1, 0, 0.99972147, 0, 0.0330462, -0.3771136, -0.1455792, -0.7174516)
+transform = Transform3D(0.023604421, 0, -0.99972135, 0, 1, 0, 0.99972135, 0, 0.023604421, -0.3771136, -0.1455792, -0.7174516)
 bullet_spread = 0.05235987755982989
 
 [node name="Marker3D2" parent="." unique_id=2101869011 instance=ExtResource("4_pkekb")]
 transform = Transform3D(-0.054276053, 0, -0.998526, 0, 1, 0, 0.998526, 0, -0.054276053, -0.35029012, -0.1488293, 0.69415045)
-projectile_scene = SubResource("PackedScene_5s68c")
-max_range = 2.5
+bullet_spread = 0.05235987755982989
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1372459598]
 transform = Transform3D(0.039171256, 0, 0.9992326, 0, 1, 0, -0.9992326, 0, 0.039171256, 1.8595943, 0, 0.06314947)

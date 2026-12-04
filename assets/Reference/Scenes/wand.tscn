@@ -7,8 +7,8 @@
 script = ExtResource("1_akdmc")
 projectile_scene = ExtResource("2_11xym")
 fire_rate = 4.0
-projectile_speed = 45.0
-max_range = 30.0
+projectile_speed = 60.0
+max_range = 40.0
 bullet_spread = 0.17453292519943295
 
 [node name="Timer" type="Timer" parent="." unique_id=728580400]

@@ -40,11 +40,11 @@ func _physics_process(delta: float) -> void:
 	if canjump:
 		randomness=randi_range(0,1000)
 		if Input.is_action_pressed("moveF") and is_on_floor() or Input.is_action_pressed("moveB"):
-			animator.play("run")
+			animator.play("run2")
 		elif randomness==0:
 			animator.play("IdleAnim1")
 		else:
-			animator.play("idleanim2")
+			animator.play("idleanim2real")
 			
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.

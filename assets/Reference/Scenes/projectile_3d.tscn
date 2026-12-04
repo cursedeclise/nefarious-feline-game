@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://do0v6f0n8bkrf"]
 
 [ext_resource type="Script" uid="uid://5j0af5y5kxgb" path="res://assets/Reference/Scenes/projectile_3d.gd" id="1_g2h15"]
-
+[ext_resource type="PackedScene" uid="uid://gqjphh0s6thd" path="res://assets/Models/greenbullet.glb" id="2_12of7"]
+[ext_resource type="PackedScene" uid="uid://d14ke8q4s27p6" path="res://assets/Models/nefarousredbullet.glb" id="2_lhikr"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_obgk2"]
 radius = 0.3
@@ -12,8 +13,13 @@ collision_mask = 4
 script = ExtResource("1_g2h15")
 can_hit = 2
 
+[node name="greenbullet" parent="." unique_id=633611671 instance=ExtResource("2_12of7")]
+unique_name_in_owner = true
+transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.5, 0, -0.5, 0, -2.1855694e-08, 0, 0, 0)
+
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2025680710]
 unique_name_in_owner = true
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
 shape = SubResource("SphereShape3D_obgk2")
 
 [node name="Timer" type="Timer" parent="." unique_id=1620673226]
@@ -21,5 +27,7 @@ unique_name_in_owner = true
 wait_time = 10.0
 one_shot = true
 
-[node name="CSGSphere3D" type="CSGSphere3D" parent="." unique_id=1023496935]
-transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+[node name="nefarousredbullet" parent="." unique_id=1500961620 instance=ExtResource("2_lhikr")]
+unique_name_in_owner = true
+transform = Transform3D(-1.57361e-08, 0, 0.36, 0, 0.36, 0, -0.36, 0, -1.57361e-08, 0, 0, 0)
+visible = false

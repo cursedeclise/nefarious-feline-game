@@ -33,12 +33,14 @@ func shoot() -> void:
 	var projectile: Projectile3D = projectile_scene.instantiate()
 	# Add the projectile as a sibling of the player so it is not affected by the wand or the player's transform.
 	owner.add_sibling(projectile)
+	projectile.nefarious=true
 	projectile.global_transform=global_transform
 	var spreadangle:=randf_range(-bullet_spread/2.0, bullet_spread/2.0)
 	projectile.rotate_y(spreadangle)
 	projectile.maxrange=max_range
 	projectile.speed=projectile_speed
 	projectile.can_hit=0b010
+	
 	_timer.start()
 
 
