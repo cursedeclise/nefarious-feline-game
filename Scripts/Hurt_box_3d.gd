@@ -33,3 +33,5 @@ func set_counts_as(new_value: int) -> void:
 	counts_as = new_value
 	collision_mask = counts_as <<1
 	collision_layer = counts_as <<1
+	
+	

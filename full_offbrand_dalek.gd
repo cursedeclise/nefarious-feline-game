@@ -11,5 +11,5 @@ func _process(delta: float) -> void:
 	pass
 
 
-func _on_timer_2_timeout() -> void:
-	anim.play("up.001")
+#func _on_timer_2_timeout() -> void:
+	#anim.play("up.001")

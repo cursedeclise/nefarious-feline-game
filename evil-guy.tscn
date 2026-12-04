@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bvn24mak1sy54" path="res://full_offbrand_dalek.glb" id="1_k8wav"]
 [ext_resource type="Script" uid="uid://br3w6bevjk5ic" path="res://evil_guy.gd" id="1_kmq8g"]
 [ext_resource type="Script" uid="uid://fxcwjvk20yk7" path="res://area_3d.gd" id="3_5s68c"]
-[ext_resource type="Script" uid="uid://ikaty2xb1dur" path="res://Scripts/Hurtbox_3d.gd" id="3_pkekb"]
+[ext_resource type="Script" uid="uid://ikaty2xb1dur" path="res://Scripts/Hurt_box_3d.gd" id="3_pkekb"]
 [ext_resource type="PackedScene" uid="uid://cvkg4c8iwmurx" path="res://marker_3d.tscn" id="4_pkekb"]
 [ext_resource type="Script" uid="uid://5j0af5y5kxgb" path="res://assets/Reference/Scenes/projectile_3d.gd" id="5_c0nnw"]
 
@@ -15,6 +15,9 @@ radius = 0.6197433
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_bfc31"]
 radius = 0.7363764
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bfc31"]
+size = Vector3(0.9286499, 0.23910522, 0.27490234)
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_obgk2"]
 radius = 0.3
@@ -39,6 +42,7 @@ transform = Transform3D(0.002658678, 0, 0.9999965, 0, 1, 0, -0.9999965, 0, 0.002
 script = ExtResource("1_kmq8g")
 
 [node name="full_offbrand_dalek" parent="." unique_id=2004082090 instance=ExtResource("1_k8wav")]
+unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0543553, 0, 0.20268822)
 
 [node name="AnimationPlayer2" type="AnimationPlayer" parent="full_offbrand_dalek" unique_id=733254263]
@@ -57,14 +61,23 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5351292, 0.12482512, 0)
 shape = SubResource("SphereShape3D_e6blt")
 debug_fill = false
 
-[node name="Hurtbox3D" type="Area3D" parent="." unique_id=963430849]
+[node name="HurtBox3D" type="Area3D" parent="." unique_id=963430849]
+unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7846444, 0, 0)
 script = ExtResource("3_pkekb")
 metadata/_custom_type_script = "uid://ikaty2xb1dur"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox3D" unique_id=1643685230]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HurtBox3D" unique_id=1643685230]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36604333, 0, 0)
 shape = SubResource("SphereShape3D_bfc31")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="HurtBox3D" unique_id=2026378474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0945163, -0.102127075, 0.6407582)
+shape = SubResource("BoxShape3D_bfc31")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="HurtBox3D" unique_id=1905357768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9740877, -0.18570673, -0.6558783)
+shape = SubResource("BoxShape3D_bfc31")
 
 [node name="Marker3D" parent="." unique_id=1753796798 instance=ExtResource("4_pkekb")]
 transform = Transform3D(0.023604421, 0, -1.3996103, 0, 1, 0, 0.99972147, 0, 0.0330462, -0.3771136, -0.1455792, -0.7174516)
@@ -80,3 +93,4 @@ transform = Transform3D(0.039171256, 0, 0.9992326, 0, 1, 0, -0.9992326, 0, 0.039
 
 [connection signal="done" from="." to="Marker3D" method="_on_node_3d_done"]
 [connection signal="area_entered" from="full_offbrand_dalek/Area3D" to="." method="_on_area_3d_area_entered"]
+[connection signal="took_hit" from="HurtBox3D" to="." method="_on_hurtbox_3d_took_hit"]
