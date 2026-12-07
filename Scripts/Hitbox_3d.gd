@@ -8,7 +8,9 @@ const CAN_HIT_MOB := 0b010
 const CAN_HIT_ENVIRONMENT := 0b100
 # these lines define what the hitbox can interact with. 
 
-@export var damage := 1
+const DAMAGE := 1
+@export var damage:= DAMAGE:
+	set= set_damage
 @export_flags("Player", "Mob", "Environment") var can_hit := CAN_HIT_PLAYER:
 	set = set_can_hit
 
@@ -29,7 +31,8 @@ func _init() -> void:
 			if area is Hurtbox3D:
 				hit_hurt_box.emit(area)
 )
-
+func set_damage(new_value:int) ->void:
+	damage=new_value
 # sets the ability to hit things 
 func set_can_hit(new_value: int) -> void:
 	can_hit = new_value

@@ -1,9 +1,8 @@
 extends Node3D
 signal done
 @onready var anim: AnimationPlayer = find_child("AnimationPlayer", true, false)
-@onready var health = 0
+@onready var _hurt_box_3d: Hurtbox3D = %Hurtbox3D
 
-#@onready var _hurt_box_3d: HurtBox3D = %HurtBox3D
 
 # Called when the node enters the scene tree for the first time.
 func _physics_process(delta: float) -> void:
@@ -19,10 +18,13 @@ func _process(delta: float) -> void:
 
 
 func _ready() -> void:
-	pass
+	_hurt_box_3d.took_hit.connect(func _on_hurt_box_took_hit(_hit_box: Hitbox3D) -> void:
+		if _hurt_box_3d.health<=0:
+			queue_free()
+		else:
+			_hurt_box_3d.health-=Hitbox3D.DAMAGE
+	)
 	
-	
-
 
 func _on_area_3d_area_entered(area: Area3D) -> void:
 	done.emit()
@@ -30,8 +32,7 @@ func _on_area_3d_area_entered(area: Area3D) -> void:
 
 
 
-func _on_hurtbox_3d_took_hit(hit_box: Hitbox3D) -> void:
-	print("test")
+
 	
 	
 	
@@ -40,7 +41,7 @@ func ready() -> void:
 	
 	
 func death() -> void:
-	if health == 0:
+	if _hurt_box_3d.health == 0:
 		set_deferred("process_mode", Node.PROCESS_MODE_DISABLED)
 		hide()
 	

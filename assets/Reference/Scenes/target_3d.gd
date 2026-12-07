@@ -6,5 +6,5 @@ class_name Mob3D extends CharacterBody3D
 
 func _ready() -> void:
 	_hurt_box_3d.took_hit.connect(func _on_hurt_box_took_hit(_hit_box: Hitbox3D) -> void:
-		pass #_dummy_skin.play_damage_animation() 
+		queue_free() #_dummy_skin.play_damage_animation() 
 )

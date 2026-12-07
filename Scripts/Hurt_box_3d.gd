@@ -25,7 +25,7 @@ const PLAYER_HITS := 0b001
 const MOB_HITS := 0b010
 const ENVIRONMENT_HITS := 0b100
 
-@export var damage := 1
+@export var health := 1
 @export_flags("Player", "Mob", "Environment") var counts_as := PLAYER_HITS:
 	set = set_counts_as
 

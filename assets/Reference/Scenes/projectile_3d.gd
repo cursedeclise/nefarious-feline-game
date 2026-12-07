@@ -1,6 +1,6 @@
 #@tool
 class_name Projectile3D extends Hitbox3D
-@onready var guy: Node3D = $f
+
 @export var projectile_vfx: PackedScene = null
 @export var impact_vfx: PackedScene = null
 @onready var _timer= %Timer
