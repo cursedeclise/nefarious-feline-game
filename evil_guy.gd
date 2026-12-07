@@ -3,7 +3,7 @@ signal done
 @onready var anim: AnimationPlayer = find_child("AnimationPlayer", true, false)
 @onready var health = 0
 
-@onready var _hurt_box_3d: HurtBox3D = %HurtBox3D
+#@onready var _hurt_box_3d: HurtBox3D = %HurtBox3D
 
 # Called when the node enters the scene tree for the first time.
 func _physics_process(delta: float) -> void:

@@ -3,13 +3,13 @@
 [ext_resource type="PackedScene" uid="uid://b430yfkptn0l8" path="res://assets/Models/shiny_telaport.glb" id="1_dej13"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_mdgpn"]
-height = 0.5335083
+height = 0.5152893
 radius = 1.4672852
 
-[node name="Area3D" type="Area3D" unique_id=747051320]
+[node name="Area3D" type="StaticBody3D" unique_id=435237084]
 
 [node name="shiny_telaport" parent="." unique_id=549798835 instance=ExtResource("1_dej13")]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=214793550]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08401489, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.074905396, 0)
 shape = SubResource("CylinderShape3D_mdgpn")
