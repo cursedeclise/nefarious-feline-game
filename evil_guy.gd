@@ -1,4 +1,4 @@
-extends Node3D
+extends CharacterBody3D
 signal done
 @onready var anim: AnimationPlayer = find_child("AnimationPlayer", true, false)
 @onready var _hurt_box_3d: Hurtbox3D = %Hurtbox3D
@@ -23,6 +23,9 @@ func _ready() -> void:
 			queue_free()
 		else:
 			_hurt_box_3d.health-=Hitbox3D.DAMAGE
+			anim.stop()
+			anim.play("ouch")
+		
 	)
 	
 

@@ -5,6 +5,33 @@
 [ext_resource type="Script" uid="uid://ikaty2xb1dur" path="res://Scripts/Hurt_box_3d.gd" id="3_pkekb"]
 [ext_resource type="PackedScene" uid="uid://cvkg4c8iwmurx" path="res://marker_3d.tscn" id="4_pkekb"]
 
+[sub_resource type="Animation" id="Animation_pkekb"]
+length = 0.001
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("%full_offbrand_dalek/..")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+
+[sub_resource type="Animation" id="Animation_c0nnw"]
+resource_name = "ouch"
+length = 1.0333333
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("%full_offbrand_dalek/..")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, 0.2, 1, 0, 0.20044523, 0, 0.36666667, 1, 0, 0, 0)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5s68c"]
+_data = {
+&"RESET": SubResource("Animation_pkekb"),
+&"ouch": SubResource("Animation_c0nnw")
+}
+
 [sub_resource type="SphereShape3D" id="SphereShape3D_e6blt"]
 radius = 0.6197433
 
@@ -16,10 +43,12 @@ transform = Transform3D(0.002658678, 0, 0.9999965, 0, 1, 0, -0.9999965, 0, 0.002
 script = ExtResource("1_kmq8g")
 
 [node name="full_offbrand_dalek" parent="." unique_id=2004082090 instance=ExtResource("1_k8wav")]
+unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0543553, 0, 0.20268822)
 
 [node name="AnimationPlayer2" type="AnimationPlayer" parent="full_offbrand_dalek" unique_id=733254263]
 unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_5s68c")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=814662677]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5351292, 0.12482512, 0)
