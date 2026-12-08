@@ -39,7 +39,7 @@ func shoot() -> void:
 	projectile.rotate_y(spreadangle)
 	projectile.maxrange=max_range
 	projectile.speed=projectile_speed
-	projectile.can_hit=0b010
+	projectile.can_hit=0b001
 	
 	_timer.start()
 

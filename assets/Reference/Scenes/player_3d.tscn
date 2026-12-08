@@ -835,6 +835,14 @@ script = ExtResource("1_qu5ip")
 CAMERA_CONTROLLER = NodePath("CameraAnchor")
 MOUSE_SENSITIVITY = 0.22
 
+[node name="dashtimer" type="Timer" parent="." unique_id=1287873187]
+unique_name_in_owner = true
+
+[node name="walljumpcooltimer" type="Timer" parent="." unique_id=1632094010]
+unique_name_in_owner = true
+wait_time = 0.3
+one_shot = true
+
 [node name="coyotetimer" type="Timer" parent="." unique_id=524001425]
 unique_name_in_owner = true
 wait_time = 0.3
@@ -904,7 +912,7 @@ bones/3/parent = 2
 bones/3/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.51326895, 7.450581e-09)
 bones/3/enabled = true
 bones/3/position = Vector3(0, 0.51326895, 7.450581e-09)
-bones/3/rotation = Quaternion(-0.0436183, -0.007100866, 0.0003100305, 0.99902296)
+bones/3/rotation = Quaternion(0, 0, 0, 1)
 bones/3/scale = Vector3(1, 1, 1)
 bones/4/name = "shoulder.L"
 bones/4/parent = 1

@@ -21,6 +21,7 @@ config/icon="uid://bv4g2a31erw42"
 
 UITestPanel="*uid://bnnxfl3thl8qk"
 Metadata="*uid://bueias8qhdf4s"
+global="*uid://b3qsyhipkxuix"
 
 [debug]
 
