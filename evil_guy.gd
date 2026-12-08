@@ -4,49 +4,34 @@ signal done
 @onready var _hurt_box_3d: Hurtbox3D = %Hurtbox3D
 
 
-# Called when the node enters the scene tree for the first time.
-func _physics_process(delta: float) -> void:
-	anim.play("up_001")
-	await get_tree().create_timer(1.0).timeout
+func _physics_process(_delta: float) -> void:
+	if not anim.is_playing():
+		anim.play("up_001")
+		await get_tree().create_timer(1.0).timeout
 	
 
-
-
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	pass
 
 
 func _ready() -> void:
 	_hurt_box_3d.took_hit.connect(func _on_hurt_box_took_hit(_hit_box: Hitbox3D) -> void:
-		if _hurt_box_3d.health<=0:
-			queue_free()
-		else:
+		if _hurt_box_3d.health>0:
 			_hurt_box_3d.health-=Hitbox3D.DAMAGE
-			anim.stop()
-			anim.play("ouch")
+			
 		
+		else:
+			queue_free()
 	)
 	
-
 func _on_area_3d_area_entered(area: Area3D) -> void:
 	done.emit()
 
+func _on_hurtbox_3d_took_hit(hit_box: Hitbox3D) -> void:
+	anim.stop()
+	anim.play("ouch")
 
 
-
-
-	
-	
-	
-func ready() -> void:
-	pass
-	
-	
-func death() -> void:
-	if _hurt_box_3d.health == 0:
-		set_deferred("process_mode", Node.PROCESS_MODE_DISABLED)
-		hide()
-	
 	
 	
