@@ -4,8 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://gqjphh0s6thd" path="res://assets/Models/greenbullet.glb" id="2_12of7"]
 [ext_resource type="PackedScene" uid="uid://d14ke8q4s27p6" path="res://assets/Models/nefarousredbullet.glb" id="2_lhikr"]
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_obgk2"]
-radius = 0.3
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_iiesu"]
 
 [node name="Projectile3D" type="Area3D" unique_id=782685975]
 collision_layer = 4
@@ -19,8 +18,8 @@ transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.5, 0, -0.5, 0, -2.1855694e-
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2025680710]
 unique_name_in_owner = true
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
-shape = SubResource("SphereShape3D_obgk2")
+transform = Transform3D(2.6749597e-15, 6.119594e-08, 1.4, 1.4, -6.119594e-08, 0, 6.119594e-08, 1.4, -6.119594e-08, 0, 0, 0.21873337)
+shape = SubResource("CapsuleShape3D_iiesu")
 
 [node name="Timer" type="Timer" parent="." unique_id=1620673226]
 unique_name_in_owner = true

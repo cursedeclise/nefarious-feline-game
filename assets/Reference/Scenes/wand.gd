@@ -23,7 +23,7 @@ var acceleration=0
 @export_range(0.0, 90.0, 0.5, "radians_as_degrees") var bullet_spread := PI / 10.0
 
 func _ready() -> void:
-	fire_rate=fire_rate
+	fire_rate=global.fireRate
 	
 
 func _physics_process(_delta: float) -> void:
