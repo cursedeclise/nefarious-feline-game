@@ -22,6 +22,9 @@ func _ready() -> void:
 			
 		
 		else:
+			anim.stop()
+			anim.play("oughmybones")
+			await get_tree().create_timer(0.7).timeout
 			queue_free()
 	)
 	
