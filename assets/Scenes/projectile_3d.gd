@@ -11,7 +11,7 @@ var speed :=10.0
 var maxrange:=10.0
 var _distancetraveled:=0.0
 var stationary:=false
-var nefarious:=false
+
 
 func _ready() -> void:
 	#_visual = projectile_vfx.instantiate()
@@ -23,9 +23,6 @@ func _ready() -> void:
 	_timer.start()
 
 func _physics_process(delta: float) -> void:
-	if nefarious:
-		green.hide()
-		red.show()
 	var distance := speed * delta
 	var motion := -transform.basis.z * distance
 	if stationary:
@@ -37,15 +34,15 @@ func _physics_process(delta: float) -> void:
 		_destroy()
 	
 func _destroy () -> void:
-		set_physics_process(false)
-		#_visual.destroy()
-		#_visual.tree_exited.connect(queue_free)
-		queue_free()
-		hit_hurt_box.disconnect(_on_hit)
+	set_physics_process(false)
+	var impact: Node3D = impact_vfx.instantiate()
+	impact.transform = transform
+	add_sibling(impact)
+	queue_free()
+	hit_hurt_box.disconnect(_on_hit)
 
 func _on_hit(_node: Hurtbox3D) -> void:
-	#var impact: Node3D = impact_vfx.instantiate()
-	#impact.transform = transform
-	#add_sibling(impact)
+	_destroy()
 	
+func _on_body_entered(body: StaticBody3D) -> void:
 	_destroy()

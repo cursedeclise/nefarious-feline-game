@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://iflm1d6bdvbe"
-path="res://.godot/imported/a_offbrand_dalek.glb-856de6bc4be0e536c7f259be9f3a52b2.scn"
+path="res://.godot/imported/a_offbrand_dalek.glb-7a112d82bd9055808e042fdc2dfcdc3e.scn"
 
 [deps]
 
-source_file="res://a_offbrand_dalek.glb"
-dest_files=["res://.godot/imported/a_offbrand_dalek.glb-856de6bc4be0e536c7f259be9f3a52b2.scn"]
+source_file="res://assets/Models/a_offbrand_dalek.glb"
+dest_files=["res://.godot/imported/a_offbrand_dalek.glb-7a112d82bd9055808e042fdc2dfcdc3e.scn"]
 
 [params]
 

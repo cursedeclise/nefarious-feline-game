@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://do0v6f0n8bkrf"]
+
+[ext_resource type="Script" uid="uid://5j0af5y5kxgb" path="res://assets/Scenes/projectile_3d.gd" id="1_20ec7"]
+[ext_resource type="PackedScene" uid="uid://b64yc1mkp40wk" path="res://assets/vfx/fireball/plasma_impact.tscn" id="2_44grp"]
+[ext_resource type="PackedScene" uid="uid://gqjphh0s6thd" path="res://assets/Models/greenbullet.glb" id="3_m2mo1"]
+[ext_resource type="PackedScene" uid="uid://d14ke8q4s27p6" path="res://assets/Models/nefarousredbullet.glb" id="4_0y6np"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_iiesu"]
+
+[node name="Projectile3D" type="Area3D" unique_id=782685975]
+collision_layer = 13
+collision_mask = 13
+script = ExtResource("1_20ec7")
+impact_vfx = ExtResource("2_44grp")
+can_hit = 6
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2025680710]
+unique_name_in_owner = true
+transform = Transform3D(2.6749597e-15, 6.119594e-08, 1.4, 1.4, -6.119594e-08, 0, 6.119594e-08, 1.4, -6.119594e-08, 0, 0, 0.21873337)
+shape = SubResource("CapsuleShape3D_iiesu")
+
+[node name="greenbullet" parent="." unique_id=633611671 instance=ExtResource("3_m2mo1")]
+unique_name_in_owner = true
+transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.5, 0, -0.5, 0, -2.1855694e-08, 0, 0, 0)
+
+[node name="Timer" type="Timer" parent="." unique_id=1620673226]
+unique_name_in_owner = true
+wait_time = 10.0
+one_shot = true
+
+[node name="nefarousredbullet" parent="." unique_id=1500961620 instance=ExtResource("4_0y6np")]
+unique_name_in_owner = true
+transform = Transform3D(-1.57361e-08, 0, 0.36, 0, 0.36, 0, -0.36, 0, -1.57361e-08, 0, 0, 0)
+visible = false
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

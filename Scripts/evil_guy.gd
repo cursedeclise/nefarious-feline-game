@@ -2,10 +2,11 @@ extends CharacterBody3D
 signal done
 @onready var anim: AnimationPlayer = find_child("AnimationPlayer", true, false)
 @onready var _hurt_box_3d: Hurtbox3D = %Hurtbox3D
-
+@export var impact_vfx: PackedScene = null
+var dying=false
 
 func _physics_process(_delta: float) -> void:
-	if not anim.is_playing():
+	if not anim.is_playing() and not dying:
 		anim.play("up_001")
 		await get_tree().create_timer(1.0).timeout
 	
@@ -22,9 +23,14 @@ func _ready() -> void:
 			
 		
 		else:
+			dying=true
 			anim.stop()
 			anim.play("oughmybones")
 			await get_tree().create_timer(0.7).timeout
+			var impact: Node3D = impact_vfx.instantiate()
+			impact.transform = transform
+			impact.scale_object_local(Vector3(1.6,1.6,1.6))
+			add_sibling(impact)
 			queue_free()
 	)
 	
@@ -32,8 +38,9 @@ func _on_area_3d_area_entered(area: Area3D) -> void:
 	done.emit()
 
 func _on_hurtbox_3d_took_hit(hit_box: Hitbox3D) -> void:
-	anim.stop()
-	anim.play("ouch")
+	if not dying:
+		anim.stop()
+		anim.play("ouch")
 
 
 	

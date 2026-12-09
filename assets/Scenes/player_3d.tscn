@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://btfvaxt4o1f78"]
 
-[ext_resource type="Script" uid="uid://bcxue54467rqp" path="res://player_3d_experimental.gd" id="1_qu5ip"]
-[ext_resource type="PackedScene" uid="uid://cwws4dah8im47" path="res://assets/Reference/Scenes/wand.tscn" id="3_duieb"]
+[ext_resource type="Script" uid="uid://bcxue54467rqp" path="res://Scripts/player_3d_experimental.gd" id="1_qu5ip"]
+[ext_resource type="PackedScene" uid="uid://cwws4dah8im47" path="res://assets/Scenes/wand.tscn" id="3_duieb"]
 [ext_resource type="PackedScene" uid="uid://bjf5grrkx571s" path="res://assets/Models/PlasmaBolter.glb" id="3_exd6r"]
 [ext_resource type="Script" uid="uid://ikaty2xb1dur" path="res://Scripts/Hurt_box_3d.gd" id="4_qu5ip"]
 
@@ -871,6 +871,8 @@ bullet_spread = 0.10471975511965978
 transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 0.007788956, 0.005489111, 0.34098816)
 
 [node name="Hurtbox3D" type="Area3D" parent="." unique_id=589406356]
+collision_layer = 2
+collision_mask = 2
 script = ExtResource("4_qu5ip")
 metadata/_custom_type_script = "uid://ikaty2xb1dur"
 

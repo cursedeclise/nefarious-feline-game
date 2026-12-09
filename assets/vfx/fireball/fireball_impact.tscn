@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://232aww8oks7n"]
 
 [ext_resource type="Shader" uid="uid://cqdbknfp24vng" path="res://assets/vfx/fireball/fireball_particles.gdshader" id="1_rjfhc"]
-[ext_resource type="Shader" uid="uid://cchdb2mkipjp4" path="res://assets/vfx/fireball/impact/ember.gdshader" id="2_ofnxe"]
 [ext_resource type="Texture2D" uid="uid://cacm3my5rnyaf" path="res://assets/vfx/fireball/impact/spark.png" id="3_0y2e8"]
 [ext_resource type="Texture2D" uid="uid://bai1togqfuxr" path="res://assets/vfx/fireball/impact/flash_impact.png" id="4_6rmxq"]
 
@@ -94,10 +93,29 @@ anim_offset_max = 1.0
 [sub_resource type="QuadMesh" id="QuadMesh_vrm2e"]
 size = Vector2(0.8, 0.8)
 
+[sub_resource type="Shader" id="Shader_5vypl"]
+code = "shader_type spatial;
+
+uniform sampler2D mask_sampler : filter_linear, repeat_disable;
+uniform vec3 tint_color : source_color = vec3(0.0, 1.0, 0.0);
+varying vec4 custom;
+
+void vertex() {
+	custom = INSTANCE_CUSTOM;
+}
+
+void fragment() {
+	ALBEDO = COLOR.rgb*tint_color;
+	EMISSION = COLOR.rgb*tint_color * 1.2;
+	ALPHA = texture(mask_sampler, UV).x * COLOR.a;
+}
+"
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_jaisa"]
 render_priority = 0
-shader = ExtResource("2_ofnxe")
+shader = SubResource("Shader_5vypl")
 shader_parameter/mask_sampler = ExtResource("3_0y2e8")
+shader_parameter/tint_color = Color(1, 1, 1, 1)
 
 [sub_resource type="Curve" id="Curve_ck6k6"]
 _data = [Vector2(0.7, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]

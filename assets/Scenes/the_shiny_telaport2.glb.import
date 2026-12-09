@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://byqwchoetxn60"
-path="res://.godot/imported/the_shiny_telaport2.glb-4b12fb9f27e744ab41ad15790583d8c7.scn"
+path="res://.godot/imported/the_shiny_telaport2.glb-e5c943e144b9612530125eeb1faf455b.scn"
 
 [deps]
 
-source_file="res://the_shiny_telaport2.glb"
-dest_files=["res://.godot/imported/the_shiny_telaport2.glb-4b12fb9f27e744ab41ad15790583d8c7.scn"]
+source_file="res://assets/Scenes/the_shiny_telaport2.glb"
+dest_files=["res://.godot/imported/the_shiny_telaport2.glb-e5c943e144b9612530125eeb1faf455b.scn"]
 
 [params]
 

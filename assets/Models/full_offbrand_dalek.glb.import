@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dgehfydk86psj"
-path="res://.godot/imported/the_shiny_telaport.glb-5410fd8790f5d5a0a7b7b7d8dc00b83c.scn"
+uid="uid://bvn24mak1sy54"
+path="res://.godot/imported/full_offbrand_dalek.glb-8b6ad8ee7b6763a659b5d188661e54d3.scn"
 
 [deps]
 
-source_file="res://the_shiny_telaport.glb"
-dest_files=["res://.godot/imported/the_shiny_telaport.glb-5410fd8790f5d5a0a7b7b7d8dc00b83c.scn"]
+source_file="res://assets/Models/full_offbrand_dalek.glb"
+dest_files=["res://.godot/imported/full_offbrand_dalek.glb-8b6ad8ee7b6763a659b5d188661e54d3.scn"]
 
 [params]
 

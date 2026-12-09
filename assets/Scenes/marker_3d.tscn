@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cvkg4c8iwmurx"]
 
-[ext_resource type="Script" uid="uid://dlpwpc7wfbwdd" path="res://marker_3d.gd" id="1_uywx6"]
-[ext_resource type="PackedScene" uid="uid://do0v6f0n8bkrf" path="res://assets/Reference/Scenes/projectile_3d.tscn" id="2_4f8bg"]
+[ext_resource type="Script" uid="uid://dlpwpc7wfbwdd" path="res://Scripts/marker_3d.gd" id="1_uywx6"]
+[ext_resource type="PackedScene" uid="uid://do0v6f0n8bkrf" path="res://assets/Scenes/projectile_3d.tscn" id="2_4f8bg"]
 
 [node name="Marker3D" type="Marker3D" unique_id=1753796798]
 script = ExtResource("1_uywx6")
