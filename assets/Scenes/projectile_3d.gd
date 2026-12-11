@@ -44,5 +44,5 @@ func _destroy () -> void:
 func _on_hit(_node: Hurtbox3D) -> void:
 	_destroy()
 	
-func _on_body_entered(body: StaticBody3D) -> void:
+func _on_body_entered(body) -> void:
 	_destroy()

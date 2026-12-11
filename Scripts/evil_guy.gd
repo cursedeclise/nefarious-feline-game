@@ -20,10 +20,12 @@ func _ready() -> void:
 	_hurt_box_3d.took_hit.connect(func _on_hurt_box_took_hit(_hit_box: Hitbox3D) -> void:
 		if _hurt_box_3d.health>0:
 			_hurt_box_3d.health-=Hitbox3D.DAMAGE
-			
-		
+			anim.stop()
+			anim.play("ouch")
 		else:
 			dying=true
+			_hurt_box_3d.collision_layer=0b000
+			_hurt_box_3d.collision_mask=0b000
 			anim.stop()
 			anim.play("oughmybones")
 			await get_tree().create_timer(0.7).timeout
@@ -37,10 +39,8 @@ func _ready() -> void:
 func _on_area_3d_area_entered(area: Area3D) -> void:
 	done.emit()
 
-func _on_hurtbox_3d_took_hit(hit_box: Hitbox3D) -> void:
-	if not dying:
-		anim.stop()
-		anim.play("ouch")
+
+
 
 
 	

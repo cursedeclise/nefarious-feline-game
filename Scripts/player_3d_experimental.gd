@@ -5,6 +5,7 @@ const SPEED = 10.5
 const JUMP_VELOCITY = 9.8
 var moveblock=true
 var randomness=0
+var playedlanding=false
 
 
 func _physics_process(delta: float) -> void:
@@ -12,11 +13,12 @@ func _physics_process(delta: float) -> void:
 	moveblock=false
 	# Add the gravity.
 	if is_on_floor() or is_on_wall():
-		global.canjump=true
-		if is_on_wall_only():
-			velocity+=global.gravity*delta
+			global.canjump=true
+	if is_on_wall_only():
+		velocity+=global.gravity*delta
 	else:
 		velocity += global.gravity * delta
+	
 	if (is_on_floor() or is_on_wall() == false) and global.canjump and $coyotetimer.is_stopped():
 		$coyotetimer.start()
 	# Handle jump.
@@ -33,16 +35,21 @@ func _physics_process(delta: float) -> void:
 		animator.stop()
 		animator.play("Jump")
 		global.canjump=false
+		playedlanding=false
 		
 		
 	if global.canjump:
-		randomness=randi_range(0,1000)
-		if Input.is_action_pressed("moveF") and is_on_floor() or Input.is_action_pressed("moveB"):
-			animator.play("run2")
-		elif randomness==0:
-			animator.play("IdleAnim1")
-		else:
-			animator.play("idleanim2real")
+		if not playedlanding:
+			animator.play("landing")
+			playedlanding=true
+		elif not animator.is_playing():
+			randomness=randi_range(0,1000)
+			if Input.is_action_pressed("moveF") and is_on_floor() or Input.is_action_pressed("moveB"):
+				animator.play("run2")
+			elif randomness==0:
+				animator.play("IdleAnim1")
+			else:
+				animator.play("idleanim3")
 			
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.

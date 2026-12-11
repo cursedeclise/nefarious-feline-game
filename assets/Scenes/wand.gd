@@ -32,7 +32,7 @@ func _physics_process(_delta: float) -> void:
 		velocity=0
 		position.z=-0.974
 	#else:
-		#acceleration=1	
+		#acceleration=1
 	velocity-=acceleration*_delta
 	position.z+=velocity*_delta
 	
