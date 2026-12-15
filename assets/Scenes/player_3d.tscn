@@ -625,6 +625,7 @@ tracks/14/keys = PackedFloat32Array(0, 1, 0.00038447196, -1.6040296e-08, -4.2552
 
 [sub_resource type="Animation" id="Animation_gs817"]
 resource_name = "idleanim3"
+length = 0.06666667
 tracks/0/type = "position_3d"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -943,6 +944,7 @@ tracks/14/keys = PackedFloat32Array(0, 1, 0.0003839232, 2.0551139e-05, -0.053493
 
 [sub_resource type="Animation" id="Animation_gyskg"]
 resource_name = "run2"
+length = 0.99
 tracks/0/type = "position_3d"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -1148,7 +1150,7 @@ bones/3/parent = 2
 bones/3/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.51326895, 7.450581e-09)
 bones/3/enabled = true
 bones/3/position = Vector3(0, 0.51326895, 7.450581e-09)
-bones/3/rotation = Quaternion(0, 0, 0, 1)
+bones/3/rotation = Quaternion(-7.450581e-09, 6.2038546e-25, 1.0339758e-25, 1)
 bones/3/scale = Vector3(1, 1, 1)
 bones/4/name = "shoulder.L"
 bones/4/parent = 1
