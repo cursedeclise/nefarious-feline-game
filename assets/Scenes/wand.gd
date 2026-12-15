@@ -19,7 +19,7 @@ var acceleration=0
 		return fire_rate
 		
 @export_range(5.0, 100.0, 0.5) var projectile_speed := 12.0
-@export_range(2.0, 40.0, 0.5) var max_range := 12.0
+@export_range(2.0, 80.0, 0.5) var max_range := 12.0
 @export_range(0.0, 90.0, 0.5, "radians_as_degrees") var bullet_spread := PI / 10.0
 
 func _ready() -> void:

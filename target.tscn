@@ -1,11 +1,94 @@
 [gd_scene format=3 uid="uid://bmhnu20o7kh70"]
 
-[ext_resource type="PackedScene" uid="uid://b684xg1nal47c" path="res://target.glb" id="1_t2jmu"]
+[ext_resource type="Script" uid="uid://bv34e70rs0ams" path="res://target.gd" id="1_e1yvt"]
+[ext_resource type="Script" uid="uid://ikaty2xb1dur" path="res://Scripts/Hurt_box_3d.gd" id="2_5ebp1"]
+[ext_resource type="PackedScene" uid="uid://gbtxovq0apyt" path="res://targetitem.tscn" id="2_e1yvt"]
 
-[node name="Area3D" type="Area3D" unique_id=776428341]
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_obgk2"]
+height = 0.3482666
+radius = 0.5991211
 
-[node name="target" parent="." unique_id=246737852 instance=ExtResource("1_t2jmu")]
+[sub_resource type="Animation" id="Animation_5ebp1"]
+length = 0.001
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0.75, 0, 0)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1696790759]
+[sub_resource type="Animation" id="Animation_uqips"]
+resource_name = "flip"
+length = 0.5
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, 0.13333334, 1, -0.5, 0, 0, 0.5, 1, 0, 0, 0)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1, 0.5, 1, 0, 1, 0, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1692658176]
+[sub_resource type="Animation" id="Animation_ufrq1"]
+resource_name = "unflip"
+length = 0.5
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, 0.13333334, 1, -0.5, 0, 0, 0.5, 1, 0, 0, 0)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 1, 0, -4.371139e-08, 0.5, 1, 0, 0, 0, 1)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_8d2pw"]
+_data = {
+&"RESET": SubResource("Animation_5ebp1"),
+&"flip": SubResource("Animation_uqips"),
+&"unflip": SubResource("Animation_ufrq1")
+}
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_c633x"]
+height = 0.65722656
+radius = 0.67089844
+
+[node name="Target" type="Area3D" unique_id=934027898]
+collision_layer = 13
+collision_mask = 13
+script = ExtResource("1_e1yvt")
+
+[node name="hurtbox3d" type="Area3D" parent="." unique_id=2019244624]
+unique_name_in_owner = true
+collision_layer = 14
+collision_mask = 14
+script = ExtResource("2_5ebp1")
+counts_as = 7
+metadata/_custom_type_script = "uid://ikaty2xb1dur"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hurtbox3d" unique_id=617705007]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0.012390137, 0.18865833, 0)
+shape = SubResource("CylinderShape3D_obgk2")
+
+[node name="target" parent="hurtbox3d" unique_id=227180560 instance=ExtResource("2_e1yvt")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.75, 0, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="hurtbox3d/target" unique_id=1696790759]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_8d2pw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1646166273]
+transform = Transform3D(-8.742278e-09, -0.2, 0, 0.2, -8.742278e-09, 0, 0, 0, 0.2, 0.030761719, 0.17538041, 0)
+shape = SubResource("CylinderShape3D_c633x")

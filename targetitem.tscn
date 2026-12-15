@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://gbtxovq0apyt"]
+
+[ext_resource type="PackedScene" uid="uid://b684xg1nal47c" path="res://target.glb" id="1_qfpur"]
+
+[node name="target" unique_id=227180560 instance=ExtResource("1_qfpur")]
+
+[node name="Cube" parent="." index="0" unique_id=790345862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0, 0)

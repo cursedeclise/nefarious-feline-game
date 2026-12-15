@@ -8,3 +8,5 @@ var canjump=true
 var airjumps=1
 var dashes=1
 var score=0
+var targetsactive=false
+var leversactive=false
