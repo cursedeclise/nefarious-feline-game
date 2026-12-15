@@ -1,6 +1,6 @@
 extends Node
 
-var playerHealth=10
+var playerHealth=8
 var dashing=false
 var fireRate=4
 var gravity=Vector3(0,-15.8,0)

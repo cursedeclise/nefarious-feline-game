@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://csowjt5ihprc7"]
 
-[ext_resource type="PackedScene" uid="uid://byqwchoetxn60" path="res://the_shiny_telaport2.glb" id="1_dej13"]
+[ext_resource type="PackedScene" uid="uid://byqwchoetxn60" path="res://assets/Scenes/the_shiny_telaport2.glb" id="1_dej13"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_mdgpn"]
 height = 0.5152893
@@ -13,4 +13,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.074905396, 0)
 shape = SubResource("CylinderShape3D_mdgpn")
 
 [node name="the_shiny_telaport2" parent="." unique_id=1175494461 instance=ExtResource("1_dej13")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.008692801)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05327916, 0, -0.008692801)
