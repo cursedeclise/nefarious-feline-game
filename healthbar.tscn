@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bgfio7r1sgsof"]
+
+[ext_resource type="Texture2D" uid="uid://ueb1lm4omhc5" path="res://health bar/words.png" id="1_vii3e"]
+[ext_resource type="Texture2D" uid="uid://d2k358bxqyyh0" path="res://health bar/words2.png" id="2_bq16f"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mdgpn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_vii3e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_bq16f")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1964470109]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1709125924]
+position = Vector2(313, 96)
+sprite_frames = SubResource("SpriteFrames_mdgpn")
+frame_progress = 0.7164584

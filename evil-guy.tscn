@@ -172,7 +172,7 @@ tracks/0/keys = PackedFloat32Array(0, 1, 0, 0.70710677, 0, 0.7071067, 0.1, 1, 0.
 
 [sub_resource type="Animation" id="Animation_jdqsx"]
 resource_name = "up_001"
-length = 0.5
+length = 1.0333333
 tracks/0/type = "rotation_3d"
 tracks/0/imported = true
 tracks/0/enabled = true
