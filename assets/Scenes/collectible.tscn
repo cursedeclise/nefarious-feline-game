@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://cmamxpsll756v"]
+
+[ext_resource type="Script" uid="uid://chwfb4sb6i7mm" path="res://assets/Scenes/collectible.gd" id="1_k8h22"]
+[ext_resource type="Script" uid="uid://ikaty2xb1dur" path="res://Scripts/Hurt_box_3d.gd" id="1_rf8vw"]
+[ext_resource type="PackedScene" uid="uid://b64yc1mkp40wk" path="res://assets/vfx/fireball/plasma_impact.tscn" id="2_8ot0t"]
+[ext_resource type="PackedScene" uid="uid://b2bxc4kc7si3f" path="res://assets/Models/Battery.glb" id="2_tefp4"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_obgk2"]
+
+[sub_resource type="Animation" id="Animation_tefp4"]
+length = 0.001
+tracks/0/type = "rotation_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0.16179638, -0.013922582, -0.08459519, 0.98309296)
+
+[sub_resource type="Animation" id="Animation_k8h22"]
+resource_name = "speeen"
+length = 2.0333333
+loop_mode = 1
+tracks/0/type = "rotation_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0.16179638, -0.013922582, -0.08459519, 0.98309296, 1, 1, -0.08946672, 0.9830736, -0.15922317, -0.014490488, 1.0333333, 1, -0.07216754, 0.9791122, -0.16778943, 0.08931867, 2, 1, 0.16179638, -0.013922582, -0.08459519, 0.98309296)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_8ot0t"]
+_data = {
+&"RESET": SubResource("Animation_tefp4"),
+&"speeen": SubResource("Animation_k8h22")
+}
+
+[node name="Collectible" type="Node3D" unique_id=1470511003]
+script = ExtResource("1_k8h22")
+impact_vfx = ExtResource("2_8ot0t")
+
+[node name="Hurtbox3D" type="Area3D" parent="." unique_id=1155002688]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+collision_layer = 8
+collision_mask = 8
+script = ExtResource("1_rf8vw")
+counts_as = 4
+metadata/_custom_type_script = "uid://ikaty2xb1dur"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox3D" unique_id=895830931]
+shape = SubResource("SphereShape3D_obgk2")
+
+[node name="Battery" parent="." unique_id=1430323882 instance=ExtResource("2_tefp4")]
+transform = Transform3D(0.98529965, 0.16182461, -0.05474877, -0.17083511, 0.9333312, -0.3157662, -1.1175871e-08, 0.3204773, 0.9472562, 0, 0.61150384, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Battery" unique_id=1980752104]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_8ot0t")
+autoplay = &"speeen"

@@ -22,6 +22,7 @@ func _ready() -> void:
 			_hurt_box_3d.health-=Hitbox3D.DAMAGE
 			anim.stop()
 			anim.play("ouch")
+			global.score+=1
 		else:
 			dying=true
 			_hurt_box_3d.collision_layer=0b000
@@ -33,6 +34,7 @@ func _ready() -> void:
 			impact.transform = transform
 			impact.scale_object_local(Vector3(1.6,1.6,1.6))
 			add_sibling(impact)
+			global.score+=3
 			queue_free()
 	)
 	
