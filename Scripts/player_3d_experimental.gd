@@ -1,6 +1,7 @@
 extends CharacterBody3D
 @onready var animator=%AnimationPlayer
 @onready var skeleton=%Skeleton3D
+@onready var _hurt_box_3d=%Hurtbox3D
 const SPEED = 10.5
 const JUMP_VELOCITY = 9.8
 var moveblock=true
@@ -44,6 +45,9 @@ func _physics_process(delta: float) -> void:
 			playedlanding=true
 		elif not animator.is_playing():
 			randomness=randi_range(0,1000)
+			if is_on_floor() and not Input.is_action_pressed("moveF") or Input.is_action_pressed("moveB"):
+				animator.stop()
+			
 			if Input.is_action_pressed("moveF") and is_on_floor() or Input.is_action_pressed("moveB"):
 				animator.play("run2")
 			elif randomness==0:
@@ -71,7 +75,16 @@ func _input(event):
 
 func _ready():
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-
+	_hurt_box_3d.took_hit.connect(func _on_hurt_box_took_hit(_hit_box: Hitbox3D) -> void:
+		if _hurt_box_3d.health>0:
+			_hurt_box_3d.health-=Hitbox3D.DAMAGE
+			global.health=_hurt_box_3d.health
+			print(global.health)
+		else:
+			_hurt_box_3d.collision_layer=0b000
+			_hurt_box_3d.collision_mask=0b000
+			get_tree().quit()
+		)
 var _mouse_input : bool = false
 var _mouse_rotation : Vector3
 var _rotation_input : float

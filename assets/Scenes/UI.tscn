@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://dl3q8m0xnmxnb"]
+
+[ext_resource type="Script" uid="uid://blklw5p6aiogg" path="res://assets/Scenes/ui.gd" id="1_3t4r4"]
+[ext_resource type="Texture2D" uid="uid://do1o4qxvdoymc" path="res://assets/textures/healthbarback.svg" id="1_b8jd5"]
+[ext_resource type="Texture2D" uid="uid://brdkukdl7fjra" path="res://assets/textures/healthbarframe.svg" id="2_3t4r4"]
+[ext_resource type="Texture2D" uid="uid://bsghqpu85fqqa" path="res://assets/textures/healthbarfill.svg" id="3_oxc2h"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_obgk2"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_w6k2d"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ype83"]
+font_size = 20
+font_color = Color(0.08627451, 0.87058824, 0.011764706, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_u8c12"]
+font_size = 20
+font_color = Color(0.08627451, 0.87058824, 0.011764706, 1)
+
+[node name="Control" type="Control" unique_id=448076129]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 64.0
+offset_bottom = 64.0
+script = ExtResource("1_3t4r4")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=704032407]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+max_value = 10.0
+step = 0.1
+texture_under = ExtResource("1_b8jd5")
+texture_over = ExtResource("2_3t4r4")
+texture_progress = ExtResource("3_oxc2h")
+texture_progress_offset = Vector2(98.694, 72.291)
+
+[node name="Label" type="Label" parent="TextureProgressBar" unique_id=485341709]
+layout_mode = 0
+offset_left = 608.0
+offset_top = 136.0
+offset_right = 659.0
+offset_bottom = 159.0
+text = "SCORE"
+label_settings = SubResource("LabelSettings_obgk2")
+
+[node name="Label2" type="Label" parent="TextureProgressBar" unique_id=908355088]
+layout_mode = 0
+offset_left = 608.0
+offset_top = 48.0
+offset_right = 648.0
+offset_bottom = 71.0
+text = "TIME"
+label_settings = SubResource("LabelSettings_w6k2d")
+
+[node name="Label3" type="Label" parent="TextureProgressBar" unique_id=775180370]
+layout_mode = 0
+offset_left = 304.0
+offset_top = 136.0
+offset_right = 356.0
+offset_bottom = 159.0
+text = "VITALS"
+
+[node name="Label" type="Label" parent="." unique_id=997995512]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 491.0
+offset_top = 40.0
+offset_right = 531.0
+offset_bottom = 63.0
+text = "0"
+label_settings = SubResource("LabelSettings_ype83")
+
+[node name="Label2" type="Label" parent="." unique_id=1351830329]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 491.0
+offset_top = 128.0
+offset_right = 531.0
+offset_bottom = 151.0
+text = "0"
+label_settings = SubResource("LabelSettings_u8c12")
