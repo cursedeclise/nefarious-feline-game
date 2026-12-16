@@ -39,7 +39,19 @@ data = PackedVector3Array(-10, -8, -10, 10, -8, -10, -10, 0, -10, -10, -8, -10, 
 [node name="Tutorial" type="Node3D" unique_id=1402552136]
 
 [node name="Collectible" parent="." unique_id=1470511003 instance=ExtResource("1_gdrka")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43672633, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.771187, 1.8054647, -39.22443)
+
+[node name="Collectible2" parent="." unique_id=2109810623 instance=ExtResource("1_gdrka")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4489479, 1.9701402, -62.079556)
+
+[node name="Collectible3" parent="." unique_id=1273273548 instance=ExtResource("1_gdrka")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55835724, 0.13597703, -3.4550552)
+
+[node name="Collectible5" parent="." unique_id=1879040522 instance=ExtResource("1_gdrka")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -57.1808, 4.8916044, -83.37603)
+
+[node name="Collectible4" parent="." unique_id=56042155 instance=ExtResource("1_gdrka")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8978958, 3.9402804, -82.37141)
 
 [node name="Boxes folder" type="Node" parent="." unique_id=1762712991]
 
