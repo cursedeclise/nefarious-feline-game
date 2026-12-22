@@ -3,6 +3,7 @@ signal done
 @onready var anim: AnimationPlayer = find_child("AnimationPlayer", true, false)
 @onready var _hurt_box_3d: Hurtbox3D = %Hurtbox3D
 @export var impact_vfx: PackedScene = null
+@onready var _Audio_stream_player: AudioStreamPlayer3D = %AudioStreamPlayer3D
 var dying=false
 
 func _physics_process(_delta: float) -> void:
@@ -28,6 +29,7 @@ func _ready() -> void:
 			_hurt_box_3d.collision_layer=0b000
 			_hurt_box_3d.collision_mask=0b000
 			anim.stop()
+			_Audio_stream_player.play()
 			anim.play("oughmybones")
 			await get_tree().create_timer(0.7).timeout
 			var impact: Node3D = impact_vfx.instantiate()
