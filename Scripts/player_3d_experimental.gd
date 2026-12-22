@@ -8,7 +8,10 @@ var moveblock=true
 var randomness=0
 var playedlanding=false
 
-
+func die():
+	#get_tree().change_scene_to_file("death")
+	get_tree().reload_current_scene()
+	
 func _physics_process(delta: float) -> void:
 	_update_camera(delta)
 	moveblock=false
@@ -83,7 +86,7 @@ func _ready():
 		else:
 			_hurt_box_3d.collision_layer=0b000
 			_hurt_box_3d.collision_mask=0b000
-			get_tree().quit()
+			die()
 		)
 var _mouse_input : bool = false
 var _mouse_rotation : Vector3

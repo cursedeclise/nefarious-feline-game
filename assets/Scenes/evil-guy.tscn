@@ -142,32 +142,46 @@ length = 0.001
 tracks/0/type = "rotation_3d"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("..")
+tracks/0/path = NodePath(".")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
-tracks/0/keys = PackedFloat32Array(0, 1, 0, 0.70710677, 0, 0.7071067)
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
 
 [sub_resource type="Animation" id="Animation_pkekb"]
 resource_name = "ouch"
 length = 0.43333334
 tracks/0/type = "rotation_3d"
 tracks/0/imported = false
-tracks/0/enabled = true
+tracks/0/enabled = false
 tracks/0/path = NodePath("..")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = PackedFloat32Array(0, 1, 0, 0.70710677, 0, 0.70710677, 0.13333334, 1, 0.11378781, 0.69789135, 0.1137878, 0.6978913, 0.26666668, 1, -0.046648834, 0.7055664, -0.04664888, 0.7055663, 0.4, 1, 0, 0.70710677, 0, 0.7071067)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1, 0.13333334, 1, -1.3197576e-08, 9.316575e-16, 0.30192536, 0.95333153, 0.26666668, 1, 3.4791594e-08, -1.5843998e-08, -0.10390331, 0.9945874, 0.4, 1, 0, 0, 0, 1)
 
 [sub_resource type="Animation" id="Animation_c0nnw"]
 resource_name = "oughmybones"
 length = 0.73333335
 tracks/0/type = "rotation_3d"
 tracks/0/imported = false
-tracks/0/enabled = true
+tracks/0/enabled = false
 tracks/0/path = NodePath("..")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = PackedFloat32Array(0, 1, 0, 0.70710677, 0, 0.7071067, 0.1, 1, 0.42279708, 0.5667828, 0.42279708, 0.5667826, 0.16666667, 1, 0.27764773, 0.65031666, 0.27764773, 0.6503166, 0.26666668, 1, 0.27764773, 0.65031666, 0.27764773, 0.6503166, 0.36666667, 1, -0.007837284, 0.7070634, -0.007837249, 0.70706326, 0.43333334, 1, -0.38933933, 0.5902668, -0.38933942, 0.5902666, 0.5, 1, 0.67832494, -0.19968726, 0.6783253, -0.19968708, 0.56666666, 1, 0.668205, 0.23130417, 0.66820556, 0.2313041, 0.6333333, 1, 0.32541412, 0.6277784, 0.32541457, 0.62777793, 0.7, 1, -0.4878772, 0.51183593, -0.48787746, 0.51183534)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0.70710677, 0, 0.7071067, 0.1, 1, 0.42279708, 0.5667828, 0.42279708, 0.5667826, 0.16666667, 1, 0.27764773, 0.65031666, 0.27764773, 0.6503166, 0.26666668, 1, 0.27764773, 0.65031666, 0.27764773, 0.6503166, 0.36666667, 1, -0.007837284, 0.7070634, -0.007837249, 0.70706326, 0.43333334, 1, -0.38933933, 0.5902668, -0.38933942, 0.5902666, 0.5, 1, 0.67832494, -0.19968726, 0.6783253, -0.19968708, 0.56666666, 1, 0.668205, 0.23130417, 0.66820556, 0.2313041, 0.6333333, 1, 0.32541412, 0.6277784, 0.32541457, 0.62777793, 0.7, 1, -0.4878772, 0.51183593, -0.48787746, 0.51183534)
 
 [sub_resource type="Animation" id="Animation_jdqsx"]
 resource_name = "up_001"
@@ -232,7 +246,7 @@ _data = {
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_obgk2"]
 
-[node name="Node3D" type="CharacterBody3D" unique_id=822559015]
+[node name="TurretEnemy" type="CharacterBody3D" unique_id=822559015]
 transform = Transform3D(-4.3711385e-08, 0, 1, 0, 0.99999994, 0, -0.99999994, 0, -4.371139e-08, 0, 0, 0)
 script = ExtResource("1_kmq8g")
 impact_vfx = ExtResource("2_ustn3")
@@ -262,7 +276,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36593628, 0, -0.04026977)
 shape = SubResource("SphereShape3D_bfc31")
 
 [node name="a_offbrand_dalek" type="Node3D" parent="." unique_id=905997967]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.523, 0, 0.22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5229998, 0, 0.22)
+rotation_edit_mode = 1
 
 [node name="back_r" type="Node3D" parent="a_offbrand_dalek" unique_id=955124335]
 transform = Transform3D(-0.003894023, -0.86953086, -0.13985185, 0.46361437, 0.031778704, -0.1657426, -0.10900768, 0.16621798, -0.6999147, 0.6731221, -0.11748014, -0.8973105)

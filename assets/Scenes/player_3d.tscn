@@ -1101,7 +1101,7 @@ fov = 30.0
 [node name="Wand" parent="CameraAnchor" unique_id=1502871393 instance=ExtResource("3_duieb")]
 transform = Transform3D(0.39999998, 0, 0, 0, 0.38637054, -0.10352768, 0, 0.10352767, 0.38637057, 0.21481764, 0.11219823, -0.9744588)
 recoil = 0.6
-aim_compensation = 9
+aim_compensation = 11
 
 [node name="PlasmaBolter" parent="CameraAnchor/Wand" unique_id=1746489572 instance=ExtResource("3_exd6r")]
 transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 0.007788956, 0.005489111, 0.34098816)
