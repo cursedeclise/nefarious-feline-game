@@ -42,8 +42,8 @@ func _physics_process(_delta: float) -> void:
 		shoot()
 		velocity=9*recoil
 		acceleration=75*recoil
-	elif Input.is_action_pressed("bigshoot") and _timer2.is_stopped():
-		bigshoot()
+	#elif Input.is_action_pressed("bigshoot") and _timer2.is_stopped():
+		#bigshoot()
 	
 
 func shoot() -> void:
