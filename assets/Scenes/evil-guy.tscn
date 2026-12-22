@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://ikaty2xb1dur" path="res://Scripts/Hurt_box_3d.gd" id="3_pkekb"]
 [ext_resource type="PackedScene" uid="uid://cvkg4c8iwmurx" path="res://assets/Scenes/marker_3d.tscn" id="4_pkekb"]
 [ext_resource type="PackedScene" uid="uid://br4ylccx12wpu" path="res://assets/Scenes/evil_projectile_3d.tscn" id="4_ustn3"]
+[ext_resource type="AudioStream" uid="uid://b32jbfx40tqee" path="res://assets/sounds/floraphonic-metal-hit-94-200422.mp3" id="6_fgi6p"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_bfc31"]
 radius = 0.733388
@@ -424,5 +425,9 @@ unique_name_in_owner = true
 transform = Transform3D(1, 0, 1.4210855e-14, 0, 1, 0, -1.7763568e-14, 0, 1, 0.2961644, 0, 0.77273345)
 stream = SubResource("AudioStreamMP3_ustn3")
 area_mask = 1
+
+[node name="pingaudio" type="AudioStreamPlayer3D" parent="." unique_id=726597646]
+unique_name_in_owner = true
+stream = ExtResource("6_fgi6p")
 
 [connection signal="took_hit" from="Hurtbox3D" to="." method="_on_hurtbox_3d_took_hit"]

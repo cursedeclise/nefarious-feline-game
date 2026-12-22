@@ -2,6 +2,9 @@ extends CharacterBody3D
 @onready var animator=%AnimationPlayer
 @onready var skeleton=%Skeleton3D
 @onready var _hurt_box_3d=%Hurtbox3D
+@onready var audio=%AudioStreamPlayer3D
+@onready var pingaudio=%pingaudio
+@onready var damageaudio=%damageaudio
 const SPEED = 10.5
 const JUMP_VELOCITY = 9.8
 var moveblock=true
@@ -38,11 +41,13 @@ func _physics_process(delta: float) -> void:
 			velocity.y = JUMP_VELOCITY	
 		animator.stop()
 		animator.play("Jump")
+		#%jumpaudio.play()
 		global.canjump=false
 		playedlanding=false
 	
 	if Input.is_action_just_pressed("interact") and global.tutorialtext>=1:
 		global.tutorialtext+=1
+		pingaudio.play()
 		if global.tutorialtext>7:
 			global.tutorialtext=0
 	
@@ -86,7 +91,7 @@ func _ready():
 		if _hurt_box_3d.health>0:
 			_hurt_box_3d.health-=Hitbox3D.DAMAGE
 			global.health=_hurt_box_3d.health
-			print(global.health)
+			%damageaudio.play()
 		else:
 			_hurt_box_3d.collision_layer=0b000
 			_hurt_box_3d.collision_mask=0b000

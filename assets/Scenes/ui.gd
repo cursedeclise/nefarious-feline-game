@@ -21,7 +21,7 @@ func _process(delta: float) -> void:
 	elif global.tutorialtext==3:
 		%Label3.text="This IS just a simulation, so the animations can be a bit janky. sorry about that."
 	elif global.tutorialtext==4:
-		%Label3.text="You can move the camera with your mouse, and LEFT CLICK to shoot your current weapon. \n The training simulation only has one gun, but if you had a second one, you could SCROLL to switch."
+		%Label3.text="You can move the camera with your mouse, and LEFT CLICK to shoot your current weapon. The training simulation only has one gun, but if you had a second one, you could SCROLL to switch."
 	elif global.tutorialtext==5:
 		%Label3.text="Those gray and green things are Battery Packs. They give you SCORE, and more SCORE means more winnings. Taking out enemies gives you SCORE, too."
 	elif global.tutorialtext==6:

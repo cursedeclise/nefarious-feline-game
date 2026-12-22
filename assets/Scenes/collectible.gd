@@ -9,5 +9,7 @@ func _ready() -> void:
 		impact.transform = transform
 		add_sibling(impact)
 		global.score+=2
+		%AudioStreamPlayer3D.play()
+		await get_tree().create_timer(0.14).timeout
 		queue_free()
 		)

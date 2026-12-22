@@ -6,6 +6,10 @@
 [ext_resource type="PackedScene" uid="uid://bjf5grrkx571s" path="res://assets/Models/PlasmaBolter.glb" id="3_exd6r"]
 [ext_resource type="Script" uid="uid://ikaty2xb1dur" path="res://Scripts/Hurt_box_3d.gd" id="4_qu5ip"]
 [ext_resource type="PackedScene" uid="uid://dl3q8m0xnmxnb" path="res://assets/Scenes/UI.tscn" id="6_nsp64"]
+[ext_resource type="AudioStream" uid="uid://bq7gpkt1ip7bb" path="res://assets/sounds/Airwave.mp3" id="7_68s6p"]
+[ext_resource type="AudioStream" uid="uid://c1j7lspo0kpa6" path="res://assets/sounds/freesound_community-cell-phone-dbl-beep-notification-83306 (mp3cut.net).mp3" id="8_2w8v1"]
+[ext_resource type="AudioStream" uid="uid://dc821twshei4r" path="res://assets/sounds/rohhsadotcom-digital-confirmation-bleep-448250 (mp3cut.net).mp3" id="9_wtc4k"]
+[ext_resource type="AudioStream" uid="uid://dnssldxye85gw" path="res://soundreality-whoosh-vortex-2-388197.mp3" id="10_t327j"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_w6k2d"]
 
@@ -1276,5 +1280,22 @@ unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_obj4b")
 
 [node name="Control" parent="." unique_id=448076129 instance=ExtResource("6_nsp64")]
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=2011050049]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10.373443, 0)
+stream = ExtResource("7_68s6p")
+
+[node name="damageaudio" type="AudioStreamPlayer3D" parent="." unique_id=1823284896]
+unique_name_in_owner = true
+stream = ExtResource("8_2w8v1")
+
+[node name="pingaudio" type="AudioStreamPlayer3D" parent="." unique_id=723304461]
+unique_name_in_owner = true
+stream = ExtResource("9_wtc4k")
+
+[node name="jumpaudio" type="AudioStreamPlayer3D" parent="." unique_id=849872155]
+unique_name_in_owner = true
+stream = ExtResource("10_t327j")
 
 [connection signal="timeout" from="coyotetimer" to="." method="_on_coyotetimer_timeout"]

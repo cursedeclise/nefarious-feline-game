@@ -23,6 +23,7 @@ func _ready() -> void:
 			_hurt_box_3d.health-=Hitbox3D.DAMAGE
 			anim.stop()
 			anim.play("ouch")
+			%pingaudio.play()
 			global.score+=1
 		else:
 			dying=true
@@ -31,6 +32,7 @@ func _ready() -> void:
 			anim.stop()
 			_Audio_stream_player.play()
 			anim.play("oughmybones")
+			%pingaudio.play()
 			await get_tree().create_timer(0.7).timeout
 			var impact: Node3D = impact_vfx.instantiate()
 			impact.transform = transform

@@ -95,9 +95,6 @@ script = ExtResource("6_vvqp3")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Everything else/Killplane" unique_id=458070299]
 shape = SubResource("WorldBoundaryShape3D_obgk2")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Everything else" unique_id=1864355211]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10.373443, 0)
-
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1857577646]
 collision_layer = 15
 collision_mask = 15
