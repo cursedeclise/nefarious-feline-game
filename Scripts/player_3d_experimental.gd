@@ -14,6 +14,8 @@ var playedlanding=false
 func die():
 	#get_tree().change_scene_to_file("death")
 	get_tree().reload_current_scene()
+	global.score=0
+	global.health=10
 	
 func _physics_process(delta: float) -> void:
 	_update_camera(delta)
