@@ -7,6 +7,7 @@ var gravity=Vector3(0,-15.8,0)
 var canjump=true
 var airjumps=1
 var dashes=1
+var finished=false
 var score=0
 var health=10
 var targetsactive=false

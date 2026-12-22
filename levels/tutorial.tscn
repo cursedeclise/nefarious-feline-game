@@ -4,10 +4,10 @@
 [ext_resource type="PackedScene" uid="uid://cmamxpsll756v" path="res://assets/Scenes/collectible.tscn" id="1_gdrka"]
 [ext_resource type="Texture2D" uid="uid://brbtohct73mlt" path="res://assets/textures/checkboard.png" id="1_yasw7"]
 [ext_resource type="Material" uid="uid://ccypd81s0p18j" path="res://assets/Models/new_standard_material_3d.tres" id="2_viysf"]
-[ext_resource type="PackedScene" uid="uid://7n1ap2he21li" path="res://assets/Scenes/target_3d.tscn" id="4_gkp25"]
 [ext_resource type="PackedScene" uid="uid://csowjt5ihprc7" path="res://assets/Scenes/telaport.tscn" id="7_c633x"]
 [ext_resource type="PackedScene" uid="uid://bryt1haevy5lx" path="res://assets/Scenes/evil-guy.tscn" id="7_gdrka"]
 [ext_resource type="PackedScene" uid="uid://bmhnu20o7kh70" path="res://target.tscn" id="7_vvqp3"]
+[ext_resource type="PackedScene" uid="uid://bvau0eig4xqw6" path="res://assets/Scenes/terminal.tscn" id="8_gdrka"]
 
 [sub_resource type="Environment" id="Environment_obgk2"]
 background_mode = 1
@@ -66,7 +66,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.854427, 5.419013, -39.7741
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -59.12699, 59.22162, 54.107887)
 
 [node name="Node3D" parent="Everything else" unique_id=822559015 instance=ExtResource("7_gdrka")]
-transform = Transform3D(-4.3711385e-08, 0, 1, 0, 0.9999999, 0, -0.9999999, 0, -4.371139e-08, 4.7249703, 1.3669974, 4.2997622)
+transform = Transform3D(-4.3711385e-08, 0, 1, 0, 0.9999999, 0, -0.9999999, 0, -4.371139e-08, 6.177675, 1.3669974, 1.1318965)
 
 [node name="Player3d" parent="Everything else" unique_id=1995079123 instance=ExtResource("1_b2m5v")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 24, 0)
@@ -80,9 +80,6 @@ directional_shadow_max_distance = 40.0
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="Everything else" unique_id=285631389]
 environment = SubResource("Environment_obgk2")
-
-[node name="Target3D" parent="Everything else" unique_id=1656957094 instance=ExtResource("4_gkp25")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -2)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1857577646]
 collision_layer = 15
@@ -307,3 +304,15 @@ material = ExtResource("2_viysf")
 
 [node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=26624801]
 shape = SubResource("ConcavePolygonShape3D_gdrka")
+
+[node name="Node3D" parent="." unique_id=1034955846 instance=ExtResource("7_gdrka")]
+transform = Transform3D(-4.3711378e-08, 0, 1, 0, 0.99999976, 0, -0.99999976, 0, -4.371139e-08, -19.57417, 3.9393473, -27.420246)
+
+[node name="Node3D2" parent="." unique_id=700153932 instance=ExtResource("7_gdrka")]
+transform = Transform3D(-4.3711385e-08, 0, 1, 0, 0.9999999, 0, -0.9999999, 0, -4.371139e-08, -20.847757, 7.1451745, -72.06526)
+
+[node name="Collectible6" parent="." unique_id=1825220529 instance=ExtResource("8_gdrka")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -68.95405, 5, -82.57256)
+
+[node name="Node3D3" parent="." unique_id=1914541234 instance=ExtResource("7_gdrka")]
+transform = Transform3D(-4.3711378e-08, 0, 1, 0, 0.99999976, 0, -0.99999976, 0, -4.371139e-08, -27.733473, 6.750084, -72.05624)

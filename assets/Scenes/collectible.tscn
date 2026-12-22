@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://b64yc1mkp40wk" path="res://assets/vfx/fireball/plasma_impact.tscn" id="2_8ot0t"]
 [ext_resource type="PackedScene" uid="uid://b2bxc4kc7si3f" path="res://assets/Models/Battery.glb" id="2_tefp4"]
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_obgk2"]
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_52jxw"]
 
 [sub_resource type="Animation" id="Animation_tefp4"]
 length = 0.001
@@ -49,7 +49,8 @@ counts_as = 4
 metadata/_custom_type_script = "uid://ikaty2xb1dur"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox3D" unique_id=895830931]
-shape = SubResource("SphereShape3D_obgk2")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("CapsuleShape3D_52jxw")
 
 [node name="Battery" parent="." unique_id=1430323882 instance=ExtResource("2_tefp4")]
 transform = Transform3D(0.98529965, 0.16182461, -0.05474877, -0.17083511, 0.9333312, -0.3157662, -1.1175871e-08, 0.3204773, 0.9472562, 0, 0.61150384, 0)
