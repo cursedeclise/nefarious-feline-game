@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://bryt1haevy5lx" path="res://assets/Scenes/evil-guy.tscn" id="7_gdrka"]
 [ext_resource type="PackedScene" uid="uid://bmhnu20o7kh70" path="res://target.tscn" id="7_vvqp3"]
 [ext_resource type="PackedScene" uid="uid://bvau0eig4xqw6" path="res://assets/Scenes/terminal.tscn" id="8_gdrka"]
+[ext_resource type="PackedScene" uid="uid://b8kskn4shmubg" path="res://assets/Scenes/terminal_2.tscn" id="10_bp3yb"]
 
 [sub_resource type="Environment" id="Environment_obgk2"]
 background_mode = 1
@@ -48,7 +49,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.771187, 1.8054647, -39.22
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4489479, 1.9701402, -62.079556)
 
 [node name="Collectible3" parent="." unique_id=1273273548 instance=ExtResource("1_gdrka")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55835724, 0.13597703, -3.4550552)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55835724, 0.13597703, -6.571953)
 
 [node name="Collectible5" parent="." unique_id=1879040522 instance=ExtResource("1_gdrka")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -57.1808, 4.8916044, -83.37603)
@@ -93,6 +94,9 @@ script = ExtResource("6_vvqp3")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Everything else/Killplane" unique_id=458070299]
 shape = SubResource("WorldBoundaryShape3D_obgk2")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Everything else" unique_id=1864355211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10.373443, 0)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1857577646]
 collision_layer = 15
@@ -329,5 +333,8 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -68.
 
 [node name="Node3D3" parent="." unique_id=1914541234 instance=ExtResource("7_gdrka")]
 transform = Transform3D(-4.3711378e-08, 0, 1, 0, 0.99999976, 0, -0.99999976, 0, -4.371139e-08, -27.733473, 6.750084, -72.05624)
+
+[node name="terminal-tutorial" parent="." unique_id=934578272 instance=ExtResource("10_bp3yb")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -2.3741865)
 
 [connection signal="body_entered" from="Everything else/Killplane" to="Everything else/Killplane" method="_on_body_entered"]

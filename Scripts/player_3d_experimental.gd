@@ -40,8 +40,12 @@ func _physics_process(delta: float) -> void:
 		animator.play("Jump")
 		global.canjump=false
 		playedlanding=false
-		
-		
+	
+	if Input.is_action_just_pressed("interact") and global.tutorialtext>=1:
+		global.tutorialtext+=1
+		if global.tutorialtext>6:
+			global.tutorialtext=0
+	
 	if global.canjump:
 		if not playedlanding:
 			animator.play("landing")

@@ -12,3 +12,4 @@ var score=0
 var health=10
 var targetsactive=false
 var leversactive=false
+var tutorialtext=0

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b8kskn4shmubg"]
 
-[ext_resource type="Script" uid="uid://755eoumoqgah" path="res://assets/Scenes/terminal.gd" id="1_cag7x"]
+[ext_resource type="Script" uid="uid://dacn4cayq31uj" path="res://assets/Scenes/terminal_2.gd" id="1_og8x8"]
 [ext_resource type="PackedScene" uid="uid://b64yc1mkp40wk" path="res://assets/vfx/fireball/plasma_impact.tscn" id="2_ap72k"]
 [ext_resource type="Script" uid="uid://ikaty2xb1dur" path="res://Scripts/Hurt_box_3d.gd" id="3_ykton"]
 [ext_resource type="PackedScene" uid="uid://dd2c2yt683eao" path="res://assets/Models/Caterminal.glb" id="4_2gprg"]
@@ -8,7 +8,7 @@
 [sub_resource type="BoxShape3D" id="BoxShape3D_obgk2"]
 
 [node name="Collectible" type="Node3D" unique_id=1470511003]
-script = ExtResource("1_cag7x")
+script = ExtResource("1_og8x8")
 impact_vfx = ExtResource("2_ap72k")
 
 [node name="Hurtbox3D" type="Area3D" parent="." unique_id=1155002688]

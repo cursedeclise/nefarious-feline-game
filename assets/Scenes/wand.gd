@@ -60,13 +60,13 @@ func shoot() -> void:
 	projectile.can_hit=0b010
 	_timer.start()
 
-func bigshoot() -> void:
-	var projectile: Projectile3D = projectile_scene_2.instantiate()
-	# Add the projectile as a sibling of the player so it is not affected by the wand or the player's transform.
-	owner.add_sibling(projectile)
-	projectile.stationary=true
-	projectile.global_transform=global_transform
-	projectile.speed=0.0
-	projectile.maxrange=3.0
-	projectile.can_hit=0b110
-	_timer2.start()
+#func bigshoot() -> void:
+	#var projectile: Projectile3D = projectile_scene_2.instantiate()
+	## Add the projectile as a sibling of the player so it is not affected by the wand or the player's transform.
+	#owner.add_sibling(projectile)
+	#projectile.stationary=true
+	#projectile.global_transform=global_transform
+	#projectile.speed=0.0
+	#projectile.maxrange=3.0
+	#projectile.can_hit=0b110
+	#_timer2.start()

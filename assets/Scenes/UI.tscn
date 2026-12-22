@@ -20,7 +20,7 @@ font_color = Color(0.08627451, 0.87058824, 0.011764706, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_oty32"]
 font = ExtResource("5_oxc2h")
-font_size = 88
+font_size = 44
 font_color = Color(0.16862746, 1, 0.33333334, 1)
 
 [node name="Control" type="Control" unique_id=448076129]
@@ -88,6 +88,16 @@ offset_bottom = 151.0
 text = "0"
 label_settings = SubResource("LabelSettings_u8c12")
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=726117208]
+unique_name_in_owner = true
+z_index = -1
+layout_mode = 0
+offset_left = 472.0
+offset_top = 760.0
+offset_right = 1432.0
+offset_bottom = 1088.0
+color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+
 [node name="Label3" type="Label" parent="." unique_id=1960044611]
 unique_name_in_owner = true
 layout_mode = 0
@@ -95,5 +105,7 @@ offset_left = 472.0
 offset_top = 760.0
 offset_right = 1429.0
 offset_bottom = 979.0
+text = "sadasdasdasd"
 label_settings = SubResource("LabelSettings_oty32")
 horizontal_alignment = 1
+autowrap_mode = 3
