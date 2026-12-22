@@ -43,7 +43,7 @@ func _physics_process(delta: float) -> void:
 	
 	if Input.is_action_just_pressed("interact") and global.tutorialtext>=1:
 		global.tutorialtext+=1
-		if global.tutorialtext>6:
+		if global.tutorialtext>7:
 			global.tutorialtext=0
 	
 	if global.canjump:
